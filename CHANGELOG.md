@@ -1,5 +1,11 @@
 # Changelog · Novità
 
+## 1.7 — 2026-12-28
+- **File chooser**: the window for opening and saving files now always fits between the bars, on any screen size.
+- **Files**: the preview panel is gone, so the list no longer moves when you select something.
+- *Scelta dei file: la finestra per aprire e salvare ora sta sempre fra le barre, su qualsiasi schermo.*
+- *Esplora file: tolto il pannello di anteprima, così l'elenco non si sposta più quando selezioni qualcosa.*
+
 ## 1.6 — 2026-12-28
 - **Themes are now `.zip` files**: Export creates one, Import accepts it, even if you made it by hand or everything sits inside a folder. Old `.darkland` files still work.
 - *I temi ora sono file `.zip`: Esporta ne crea uno e Importa lo accetta, anche se fatto a mano o con tutto dentro una cartella. I vecchi file `.darkland` funzionano ancora.*
