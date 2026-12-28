@@ -1,5 +1,9 @@
 # Changelog · Novità
 
+## 1.6 — 2026-12-28
+- **Themes are now `.zip` files**: Export creates one, Import accepts it, even if you made it by hand or everything sits inside a folder. Old `.darkland` files still work.
+- *I temi ora sono file `.zip`: Esporta ne crea uno e Importa lo accetta, anche se fatto a mano o con tutto dentro una cartella. I vecchi file `.darkland` funzionano ancora.*
+
 ## 1.5 — 2026-12-28
 - **Audio mixer**: the engine was rewritten and its source code is now public, in [`src/mixer`](src/mixer). It works exactly as before.
 - *Mixer audio: il motore è stato riscritto e il suo codice sorgente ora è pubblico, in [`src/mixer`](src/mixer). Funziona esattamente come prima.*
