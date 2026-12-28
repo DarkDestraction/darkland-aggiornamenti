@@ -7,6 +7,7 @@
 ![Versione](https://img.shields.io/badge/versione-1.4-A855F7?style=flat-square)
 ![Base](https://img.shields.io/badge/base-Arch%20Linux-7C3AED?style=flat-square&logo=archlinux&logoColor=white)
 ![Desktop](https://img.shields.io/badge/desktop-Hyprland-7C3AED?style=flat-square)
+![Licenza](https://img.shields.io/badge/licenza-GPL--3.0-7C3AED?style=flat-square)
 ![Stato](https://img.shields.io/badge/stato-in%20sviluppo-EC4878?style=flat-square)
 
 [English](README.md) · **Italiano**
@@ -158,6 +159,12 @@ Gran parte di quelli supportati da OpenRGB. Sono escluse le lampade di rete, com
 ## Segnalazioni
 
 Hai trovato un problema o hai un'idea? [Apri una segnalazione](https://github.com/DarkDestraction/darkland-aggiornamenti/issues/new/choose), in italiano o in inglese.
+
+## Licenza
+
+Il codice proprio di DarkLand è distribuito con licenza [GNU GPL 3.0](LICENSE): puoi usarlo, studiarlo, modificarlo e condividerlo, purché le versioni che condividi restino sotto la stessa licenza.
+
+I programmi di terzi, compresi quelli elencati qui sotto, mantengono la loro licenza. Nomi e loghi degli altri progetti appartengono ai rispettivi proprietari.
 
 ## Ringraziamenti
 

@@ -7,6 +7,7 @@
 ![Version](https://img.shields.io/badge/version-1.4-A855F7?style=flat-square)
 ![Base](https://img.shields.io/badge/base-Arch%20Linux-7C3AED?style=flat-square&logo=archlinux&logoColor=white)
 ![Desktop](https://img.shields.io/badge/desktop-Hyprland-7C3AED?style=flat-square)
+![License](https://img.shields.io/badge/license-GPL--3.0-7C3AED?style=flat-square)
 ![Status](https://img.shields.io/badge/status-early%20development-EC4878?style=flat-square)
 
 **English** · [Italiano](README.it.md)
@@ -158,6 +159,12 @@ Most of those supported by OpenRGB. Network lamps such as Philips Hue and Nanole
 ## Feedback
 
 Found a problem or have an idea? [Open an issue](https://github.com/DarkDestraction/darkland-aggiornamenti/issues/new/choose), in English or Italian.
+
+## License
+
+DarkLand's own code is released under the [GNU GPL 3.0](LICENSE): you can use, study, change and share it, as long as the versions you share stay under the same licence.
+
+Third-party software, including the parts listed below, keeps its own licence. The names and logos of other projects belong to their owners.
 
 ## Credits
 
