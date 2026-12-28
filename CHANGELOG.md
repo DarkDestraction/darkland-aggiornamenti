@@ -1,5 +1,11 @@
 # Changelog · Novità
 
+## 1.9 — 2026-12-28
+- **Fullscreen Windows games**: fixed clicks landing away from the pointer after using the taskbar or when another window opened. New windows now open behind the game.
+- **Taskbar**: clicking a hidden game brings it back instead of minimizing it.
+- *Giochi Windows a schermo intero: corretti i clic che finivano lontano dal puntatore dopo aver usato la barra o quando si apriva un'altra finestra. Le finestre nuove ora si aprono dietro al gioco.*
+- *Barra delle app: cliccando un gioco nascosto ora torna davanti, invece di essere minimizzato.*
+
 ## 1.8 — 2026-12-28
 - **Show desktop (Super + D)**: with two screens, it now works on a fullscreen game even when the mouse is on the other screen, and always brings the game back.
 - **Window grid**: fixed an error that could appear when a window opened.

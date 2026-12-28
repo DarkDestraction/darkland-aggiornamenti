@@ -4,7 +4,7 @@
 
 **Un desktop Linux completo, scuro e pronto per giocare, basato su Arch e Hyprland.<br>Si regola tutto da finestre e pulsanti, non da file di configurazione.**
 
-![Versione](https://img.shields.io/badge/versione-1.8-A855F7?style=flat-square)
+![Versione](https://img.shields.io/badge/versione-1.9-A855F7?style=flat-square)
 ![Base](https://img.shields.io/badge/base-Arch%20Linux-7C3AED?style=flat-square&logo=archlinux&logoColor=white)
 ![Desktop](https://img.shields.io/badge/desktop-Hyprland-7C3AED?style=flat-square)
 ![Licenza](https://img.shields.io/badge/licenza-GPL--3.0-7C3AED?style=flat-square)
