@@ -4,7 +4,7 @@
 
 **Un desktop Linux completo, scuro e pronto per giocare, basato su Arch e Hyprland.<br>Si regola tutto da finestre e pulsanti, non da file di configurazione.**
 
-![Versione](https://img.shields.io/badge/versione-1.4-A855F7?style=flat-square)
+![Versione](https://img.shields.io/badge/versione-1.5-A855F7?style=flat-square)
 ![Base](https://img.shields.io/badge/base-Arch%20Linux-7C3AED?style=flat-square&logo=archlinux&logoColor=white)
 ![Desktop](https://img.shields.io/badge/desktop-Hyprland-7C3AED?style=flat-square)
 ![Licenza](https://img.shields.io/badge/licenza-GPL--3.0-7C3AED?style=flat-square)
@@ -162,7 +162,7 @@ Hai trovato un problema o hai un'idea? [Apri una segnalazione](https://github.co
 
 ## Licenza
 
-Il codice proprio di DarkLand è distribuito con licenza [GNU GPL 3.0](LICENSE): puoi usarlo, studiarlo, modificarlo e condividerlo, purché le versioni che condividi restino sotto la stessa licenza.
+Il codice proprio di DarkLand è distribuito con licenza [GNU GPL 3.0](LICENSE): puoi usarlo, studiarlo, modificarlo e condividerlo, purché le versioni che condividi restino sotto la stessa licenza. Il desktop è fatto di script e file QML leggibili direttamente nel pacchetto; il motore del mixer audio, l'unica parte nostra compilata, ha il sorgente in [`src/mixer`](src/mixer).
 
 I programmi di terzi, compresi quelli elencati qui sotto, mantengono la loro licenza. Nomi e loghi degli altri progetti appartengono ai rispettivi proprietari.
 

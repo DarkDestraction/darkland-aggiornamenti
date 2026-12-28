@@ -1,5 +1,9 @@
 # Changelog · Novità
 
+## 1.5 — 2026-12-28
+- **Audio mixer**: the engine was rewritten and its source code is now public, in [`src/mixer`](src/mixer). It works exactly as before.
+- *Mixer audio: il motore è stato riscritto e il suo codice sorgente ora è pubblico, in [`src/mixer`](src/mixer). Funziona esattamente come prima.*
+
 ## 1.4 — 2026-12-28
 - **RGB lighting** in Settings: each device on its own, one colour for everything, or the theme colour. OpenRGB is no longer needed.
 - *Luci RGB in Impostazioni: ogni dispositivo per conto suo, un solo colore per tutto, oppure il colore del tema. OpenRGB non serve più.*

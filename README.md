@@ -4,7 +4,7 @@
 
 **A complete, dark, gaming-ready Linux desktop built on Arch and Hyprland.<br>Everything is set from windows and buttons, not from config files.**
 
-![Version](https://img.shields.io/badge/version-1.4-A855F7?style=flat-square)
+![Version](https://img.shields.io/badge/version-1.5-A855F7?style=flat-square)
 ![Base](https://img.shields.io/badge/base-Arch%20Linux-7C3AED?style=flat-square&logo=archlinux&logoColor=white)
 ![Desktop](https://img.shields.io/badge/desktop-Hyprland-7C3AED?style=flat-square)
 ![License](https://img.shields.io/badge/license-GPL--3.0-7C3AED?style=flat-square)
@@ -162,7 +162,7 @@ Found a problem or have an idea? [Open an issue](https://github.com/DarkDestract
 
 ## License
 
-DarkLand's own code is released under the [GNU GPL 3.0](LICENSE): you can use, study, change and share it, as long as the versions you share stay under the same licence.
+DarkLand's own code is released under the [GNU GPL 3.0](LICENSE): you can use, study, change and share it, as long as the versions you share stay under the same licence. The desktop is made of scripts and QML files you can read directly in the package; the audio mixer engine, the only compiled part of our own, has its source in [`src/mixer`](src/mixer).
 
 Third-party software, including the parts listed below, keeps its own licence. The names and logos of other projects belong to their owners.
 
