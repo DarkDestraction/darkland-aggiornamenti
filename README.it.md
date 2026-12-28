@@ -1,0 +1,153 @@
+<div align="center">
+
+<img src="docs/img/banner.png" alt="DarkLand" width="100%">
+
+**Un desktop Linux completo, scuro e pronto per giocare, basato su Arch e Hyprland.<br>Si regola tutto da finestre e pulsanti, non da file di configurazione.**
+
+![Versione](https://img.shields.io/badge/versione-1.4-A855F7?style=flat-square)
+![Base](https://img.shields.io/badge/base-Arch%20Linux-7C3AED?style=flat-square&logo=archlinux&logoColor=white)
+![Desktop](https://img.shields.io/badge/desktop-Hyprland-7C3AED?style=flat-square)
+![Stato](https://img.shields.io/badge/stato-in%20sviluppo-EC4878?style=flat-square)
+
+[English](README.md) · **Italiano**
+
+[Funzioni](#funzioni) · [Immagini](#immagini) · [Installazione](#installazione) · [Aggiornamenti](#aggiornamenti) · [Domande](#domande-frequenti) · [Novità](CHANGELOG.md)
+
+<img src="docs/img/desktop.png" alt="Il desktop di DarkLand: terminale, gestore dei file e menu delle app" width="100%">
+
+</div>
+
+## Cos'è DarkLand?
+
+Hyprland è veloce e bello, ma di solito si parte da uno schermo vuoto e un file di testo. DarkLand ne fa un sistema finito: installazione guidata, due barre, un negozio di app, le Impostazioni e una serie di programmi suoi, tutti con lo stesso tema.
+
+È basato su Arch Linux, con il kernel e i pacchetti ottimizzati di [CachyOS](https://cachyos.org).
+
+> [!NOTE]
+> DarkLand è un progetto giovane, portato avanti da una sola persona. **L'interfaccia per ora è solo in italiano** e le prove su PC veri sono ancora poche.
+
+## Funzioni
+
+| | |
+|---|---|
+| 🎨 **Un tema per tutto** | Cambi tema e cambiano barre, finestre, icone, schermata di accesso e app di sistema. Puoi creare, importare ed esportare i tuoi. |
+| ⚙️ **Impostazioni vere** | Schermi, rete, tastiera e mouse, stampanti, dischi, riposo, app predefinite, scorciatoie e altro. |
+| 🛍️ **Negozio** | Pacchetti di Arch e app di Flathub nello stesso posto. |
+| 🎮 **Pronto per giocare** | Steam, Lutris, GameMode, MangoHud e Gamescope sono già installati, e il driver della scheda video lo sceglie l'installazione. |
+| 💡 **Luci RGB** | Ogni dispositivo per conto suo, tutti dello stesso colore, oppure del colore del tema. Non resta niente acceso in background. |
+| 🖱️ **Tasti, macro e DPI** | Cambi i tasti di mouse e tastiera, anche per singola app o gioco. DPI sui mouse supportati. |
+| 📱 **Telefono sul PC** | Vedi e controlli lo schermo di Android e iPhone. |
+| 🎚️ **Mixer audio** | Ingressi e uscite virtuali, per mandare ogni suono dove vuoi. |
+| ⏪ **Istantanee** | Una prima di ogni aggiornamento del sistema, e si torna indietro anche dal menu di avvio. |
+| 🔒 **Sicurezza** | Firewall già acceso, cifratura del disco a scelta, aggiornamenti firmati. |
+
+Funzioni facoltative, spente finché non le accendi: tablet come secondo schermo, desktop remoto con Tailscale, controllo delle ventole.
+
+## Immagini
+
+| Negozio | Luci |
+|---|---|
+| ![Negozio](docs/img/negozio.png) | ![Luci](docs/img/luci.png) |
+| **Temi** | **Aggiornamenti e Gestione attività** |
+| ![Temi](docs/img/temi.png) | ![Aggiornamenti e Gestione attività](docs/img/aggiornamenti.png) |
+| **Accesso** | **Installazione** |
+| ![Accesso](docs/img/accesso.png) | ![Installazione](docs/img/installazione.png) |
+
+<details>
+<summary><b>Mixer audio</b></summary>
+
+![Mixer](docs/img/mixer.png)
+
+</details>
+
+<sub>Immagini prese in una macchina virtuale col tema di partenza. I dispositivi nella pagina Luci sono di esempio.</sub>
+
+## Installazione
+
+> [!IMPORTANT]
+> **L'ISO non è ancora scaricabile da tutti.** Per sapere quando lo sarà, segui la repo (*Watch → Custom → Releases*).
+
+| | Minimo | Consigliato |
+|---|---|---|
+| **Processore** | Intel Core di quarta generazione (2013) o AMD Ryzen | |
+| **Memoria** | 4 GB | 8 GB |
+| **Disco** | 40 GB | SSD |
+| **Firmware** | UEFI, con Secure Boot spento durante l'installazione | |
+| **Internet** | Necessario: si scaricano 2-3 GB | |
+
+Puoi provare DarkLand dalla chiavetta senza toccare il disco, installarlo accanto a Windows o usare il disco intero. Tutti i passaggi sono nella [guida all'installazione](docs/installazione.md).
+
+## Aggiornamenti
+
+I sistemi installati con l'ISO attuale sono già collegati a questa repo. Le versioni nuove compaiono in **Impostazioni → Aggiornamenti**.
+
+<details>
+<summary><b>Collegare un sistema installato con una ISO più vecchia</b></summary>
+
+Si fa una volta sola, e funziona soltanto sui sistemi DarkLand:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/DarkDestraction/darkland-aggiornamenti/main/collega.sh -o /tmp/collega.sh
+sudo bash /tmp/collega.sh
+```
+
+Per scollegarlo, lasciando il sistema com'è:
+
+```bash
+sudo bash /tmp/collega.sh --togli
+```
+
+</details>
+
+I pacchetti sono firmati, e `pacman` rifiuta tutto quello che non corrisponde a questa chiave:
+
+```
+91519584A6BA5E509F84559B7F02ED580A648464
+```
+
+### Cosa c'è in questa repo
+
+| File | A cosa serve |
+|---|---|
+| `darkland-*.pkg.tar.zst`, `.sig` | Gli ultimi pacchetti di DarkLand e le loro firme |
+| `darkland.db`, `darkland.files`, `ultima` | L'indice letto da `pacman` e dall'installazione |
+| `collega.sh` | Collega un sistema DarkLand agli aggiornamenti |
+| `docs/` | Guide e immagini |
+
+## Domande frequenti
+
+<details>
+<summary><b>Posso installarlo sul mio Arch?</b></summary>
+
+No. Il pacchetto richiede un sistema installato con l'ISO di DarkLand, e `collega.sh` si ferma su tutto il resto.
+</details>
+
+<details>
+<summary><b>Posso tenere Windows?</b></summary>
+
+Sì. L'installazione può usare lo spazio libero e lasciare Windows com'è; il sistema si sceglie all'accensione. Prima copia i tuoi file.
+</details>
+
+<details>
+<summary><b>Un aggiornamento cancella le mie impostazioni?</b></summary>
+
+Le configurazioni che hai cambiato restano come sono, e quella nuova viene messa a parte. I programmi si aggiornano, con una copia se li avevi modificati.
+</details>
+
+<details>
+<summary><b>Quali dispositivi RGB funzionano?</b></summary>
+
+Gran parte di quelli supportati da OpenRGB. Sono escluse le lampade di rete, come Philips Hue e Nanoleaf.
+</details>
+
+## Segnalazioni
+
+Hai trovato un problema o hai un'idea? [Apri una segnalazione](https://github.com/DarkDestraction/darkland-aggiornamenti/issues/new/choose), in italiano o in inglese.
+
+## Ringraziamenti
+
+DarkLand esiste grazie a [Arch Linux](https://archlinux.org), [CachyOS](https://cachyos.org), [Hyprland](https://hypr.land), [Quickshell](https://quickshell.org), [OpenRGB](https://openrgb.org), [UxPlay](https://github.com/FDH2/UxPlay), [scrcpy](https://github.com/Genymobile/scrcpy) e [libratbag](https://github.com/libratbag/libratbag).
+
+Il motore delle luci deriva da OpenRGB (GPL-2.0-or-later) e lo schermo dell'iPhone usa UxPlay modificato (GPL-3.0). Riferimenti ai sorgenti e modifiche sono dentro il pacchetto, in `/usr/share/doc/darkland` e `/usr/share/licenses/darkland`.
+
+DarkLand è un progetto indipendente, non affiliato a nessuno di questi.

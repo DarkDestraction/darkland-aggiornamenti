@@ -1,0 +1,17 @@
+# Changelog · Novità
+
+## 1.4 — 2026-12-28
+- **RGB lighting** in Settings: each device on its own, one colour for everything, or the theme colour. OpenRGB is no longer needed.
+- *Luci RGB in Impostazioni: ogni dispositivo per conto suo, un solo colore per tutto, oppure il colore del tema. OpenRGB non serve più.*
+
+## 1.3 — 2026-12-27
+- **Keys, macros and DPI**: remap mouse and keyboard, even per app or game.
+- **Phone**: view and control Android and iPhone.
+- Fixed the mouse pointer being off after Super + D in full-screen games.
+- *Tasti, macro e DPI, anche per singola app o gioco. Telefono: schermo e controllo di Android e iPhone. Corretto il mouse fuori posto dopo Super + D nei giochi a schermo intero.*
+
+## 1.0 — 2026-12-27
+- First version delivered as signed updates.
+- *Prima versione distribuita con aggiornamenti firmati.*
+
+<sub>1.1 and 1.2 were internal versions. · La 1.1 e la 1.2 sono state versioni interne.</sub>

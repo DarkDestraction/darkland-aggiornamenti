@@ -1,0 +1,31 @@
+name: "🐞 Bug / Problema"
+description: "Something does not work · Qualcosa non funziona"
+labels: ["bug"]
+body:
+  - type: textarea
+    id: cosa
+    attributes:
+      label: "What happens? · Cosa succede?"
+      description: "And what did you expect instead? · E cosa ti aspettavi?"
+    validations:
+      required: true
+  - type: textarea
+    id: passi
+    attributes:
+      label: "How to reproduce it · Come si ripete"
+      placeholder: "1. ...\n2. ..."
+  - type: input
+    id: versione
+    attributes:
+      label: "DarkLand version · Versione"
+      description: "Run · Scrivi nel terminale: `pacman -Q darkland`"
+    validations:
+      required: true
+  - type: input
+    id: pc
+    attributes:
+      label: "Hardware"
+      description: "Processor, graphics card, laptop or desktop · Processore, scheda video, portatile o fisso"
+  - type: markdown
+    attributes:
+      value: "Issues are public: remove personal data from logs and images. · Le segnalazioni sono pubbliche: togli i dati personali da testi e immagini."

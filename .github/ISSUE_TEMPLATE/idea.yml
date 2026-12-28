@@ -1,0 +1,11 @@
+name: "💡 Idea"
+description: "Suggest an improvement · Proponi un miglioramento"
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: "What would you like? · Cosa vorresti?"
+      description: "What would it be useful for? · A cosa ti servirebbe?"
+    validations:
+      required: true
