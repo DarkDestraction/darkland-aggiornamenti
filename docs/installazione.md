@@ -1,6 +1,6 @@
 # Installare DarkLand
 
-> L'ISO non è ancora scaricabile da tutti: la guida è per chi l'ha già ricevuta.
+> [Scarica l'ultima ISO](https://github.com/DarkDestraction/darkland-aggiornamenti/releases/latest)
 
 ## Cosa serve
 - Un PC con processore Intel dalla quarta generazione (2013) in poi, oppure AMD Ryzen. Se è troppo vecchio, te lo dice la chiavetta stessa.

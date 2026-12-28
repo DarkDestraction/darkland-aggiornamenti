@@ -11,7 +11,7 @@
 
 **English** · [Italiano](README.it.md)
 
-[Features](#features) · [Screenshots](#screenshots) · [Installation](#installation) · [Updates](#updates) · [FAQ](#faq) · [Changelog](CHANGELOG.md)
+[**Download**](https://github.com/DarkDestraction/darkland-aggiornamenti/releases/latest) · [Features](#features) · [Screenshots](#screenshots) · [Installation](#installation) · [Updates](#updates) · [FAQ](#faq) · [Changelog](CHANGELOG.md)
 
 <img src="docs/img/desktop.png" alt="The DarkLand desktop: terminal, file manager and app menu" width="100%">
 
@@ -64,8 +64,10 @@ Optional extras, all off until you enable them: tablet as a second screen, remot
 
 ## Installation
 
-> [!IMPORTANT]
-> **The ISO is not available for public download yet.** Watch this repository (*Watch → Custom → Releases*) to know when it is.
+### [⬇ Download the latest ISO](https://github.com/DarkDestraction/darkland-aggiornamenti/releases/latest)
+
+> [!WARNING]
+> DarkLand is in early development. **Back up your files before installing**, or try it from the USB stick first: nothing is written to the disk.
 
 | | Minimum | Recommended |
 |---|---|---|
@@ -76,6 +78,19 @@ Optional extras, all off until you enable them: tablet as a second screen, remot
 | **Internet** | Required: 2–3 GB are downloaded | |
 
 You can try DarkLand from the USB stick without touching the disk, install it next to Windows, or use the whole disk. The full walkthrough is in the [installation guide](docs/installazione.md) (Italian).
+
+<details>
+<summary><b>Checking the download</b></summary>
+
+With the ISO and its `.sha256` file in the same folder:
+
+```bash
+sha256sum -c darkland-*.iso.sha256
+```
+
+On Windows, compare the result of `Get-FileHash` in PowerShell with the text in the `.sha256` file. The `.sig` file is signed with the key shown under [Updates](#updates).
+
+</details>
 
 ## Updates
 

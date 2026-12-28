@@ -11,7 +11,7 @@
 
 [English](README.md) · **Italiano**
 
-[Funzioni](#funzioni) · [Immagini](#immagini) · [Installazione](#installazione) · [Aggiornamenti](#aggiornamenti) · [Domande](#domande-frequenti) · [Novità](CHANGELOG.md)
+[**Scarica**](https://github.com/DarkDestraction/darkland-aggiornamenti/releases/latest) · [Funzioni](#funzioni) · [Immagini](#immagini) · [Installazione](#installazione) · [Aggiornamenti](#aggiornamenti) · [Domande](#domande-frequenti) · [Novità](CHANGELOG.md)
 
 <img src="docs/img/desktop.png" alt="Il desktop di DarkLand: terminale, gestore dei file e menu delle app" width="100%">
 
@@ -64,8 +64,10 @@ Funzioni facoltative, spente finché non le accendi: tablet come secondo schermo
 
 ## Installazione
 
-> [!IMPORTANT]
-> **L'ISO non è ancora scaricabile da tutti.** Per sapere quando lo sarà, segui la repo (*Watch → Custom → Releases*).
+### [⬇ Scarica l'ultima ISO](https://github.com/DarkDestraction/darkland-aggiornamenti/releases/latest)
+
+> [!WARNING]
+> DarkLand è ancora in sviluppo. **Copia i tuoi file prima di installarlo**, oppure provalo prima dalla chiavetta: sul disco non viene scritto niente.
 
 | | Minimo | Consigliato |
 |---|---|---|
@@ -76,6 +78,19 @@ Funzioni facoltative, spente finché non le accendi: tablet come secondo schermo
 | **Internet** | Necessario: si scaricano 2-3 GB | |
 
 Puoi provare DarkLand dalla chiavetta senza toccare il disco, installarlo accanto a Windows o usare il disco intero. Tutti i passaggi sono nella [guida all'installazione](docs/installazione.md).
+
+<details>
+<summary><b>Controllare il file scaricato</b></summary>
+
+Con l'ISO e il suo file `.sha256` nella stessa cartella:
+
+```bash
+sha256sum -c darkland-*.iso.sha256
+```
+
+Su Windows, confronta il risultato di `Get-FileHash` in PowerShell con il testo del file `.sha256`. Il file `.sig` è firmato con la chiave che trovi in [Aggiornamenti](#aggiornamenti).
+
+</details>
 
 ## Aggiornamenti
 
