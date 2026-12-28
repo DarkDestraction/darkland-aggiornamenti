@@ -1,5 +1,11 @@
 # Changelog · Novità
 
+## 1.8 — 2026-12-28
+- **Show desktop (Super + D)**: with two screens, it now works on a fullscreen game even when the mouse is on the other screen, and always brings the game back.
+- **Window grid**: fixed an error that could appear when a window opened.
+- *Mostra desktop (Super + D): con due schermi ora funziona su un gioco a schermo intero anche se il mouse è sull'altro schermo, e il gioco torna sempre.*
+- *Griglia delle finestre: corretto un errore che poteva comparire all'apertura di una finestra.*
+
 ## 1.7 — 2026-12-28
 - **File chooser**: the window for opening and saving files now always fits between the bars, on any screen size.
 - **Files**: the preview panel is gone, so the list no longer moves when you select something.
