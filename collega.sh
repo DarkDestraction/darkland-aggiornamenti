@@ -33,7 +33,7 @@ curl -fsSL --retry 3 -o "$T/$nome" "$URL/$nome"; curl -fsSL --retry 3 -o "$T/$no
 pacman-key --verify "$T/$nome.sig" "$T/$nome" >/dev/null 2>&1 || { echo "Firma non valida: mi fermo, non ho installato niente."; exit 1; }
 if command -v snapper >/dev/null && [[ -e /etc/snapper/configs/root ]]; then snapper -c root create -c number -d "prima di collegare DarkLand" || true; fi
 # i file ci sono gia', messi dall'installazione: qui passano sotto il controllo di pacman
-pacman -U --noconfirm --overwrite '/usr/share/darkland/*,/usr/lib/darkland/*,/usr/lib/systemd/user/*,/etc/*,/usr/local/*,/usr/share/polkit-1/*,/usr/share/plymouth/themes/darkland/*' "$T/$nome"
+pacman -U --noconfirm --overwrite '/usr/share/darkland/*,/usr/lib/darkland/*,/usr/lib/systemd/user/*,/etc/*,/usr/local/*,/usr/share/polkit-1/*,/usr/share/plymouth/themes/darkland/*,/usr/lib/udev/rules.d/*,/usr/lib/modules-load.d/darkland-*,/usr/share/doc/darkland/*,/usr/share/licenses/darkland/*,/usr/share/libratbag/darkland-*,/usr/lib/systemd/system/dbus-org.freedesktop.Avahi.service' "$T/$nome"
 cp -n "$CONF" "$CONF.prima-di-darkland"
 togli_voce
 printf '# DarkLand: aggiornamenti\n[darkland]\nSigLevel = Required DatabaseOptional\nServer = %s\n# fine DarkLand\n' "$URL" >> "$CONF"
