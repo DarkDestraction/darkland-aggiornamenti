@@ -12,7 +12,7 @@
 
 [English](README.md) · **Italiano**
 
-[**Scarica**](https://github.com/DarkDestraction/darkland-aggiornamenti/releases/latest) · [Funzioni](#funzioni) · [Immagini](#immagini) · [Installazione](#installazione) · [Aggiornamenti](#aggiornamenti) · [Domande](#domande-frequenti) · [Novità](CHANGELOG.md)
+[**Scarica**](https://github.com/DarkDestraction/darkland-aggiornamenti/releases/latest) · [**Temi**](https://darkdestraction.github.io/darkland-temi/) · [Funzioni](#funzioni) · [Immagini](#immagini) · [Installazione](#installazione) · [Aggiornamenti](#aggiornamenti) · [Domande](#domande-frequenti) · [Novità](CHANGELOG.md)
 
 <img src="docs/img/desktop.png" alt="Il desktop di DarkLand: terminale, gestore dei file e menu delle app" width="100%">
 
@@ -31,7 +31,7 @@ Hyprland è veloce e bello, ma di solito si parte da uno schermo vuoto e un file
 
 | | |
 |---|---|
-| 🎨 **Un tema per tutto** | Cambi tema e cambiano barre, finestre, icone, schermata di accesso e app di sistema. Puoi creare, importare ed esportare i tuoi. |
+| 🎨 **Un tema per tutto** | Cambi tema e cambiano barre, finestre, icone, schermata di accesso e app di sistema. Puoi creare i tuoi, oppure [scaricarli e condividerli nella galleria](https://darkdestraction.github.io/darkland-temi/). |
 | ⚙️ **Impostazioni vere** | Schermi, rete, tastiera e mouse, stampanti, dischi, riposo, app predefinite, scorciatoie e altro. |
 | 🛍️ **Negozio** | Pacchetti di Arch e app di Flathub nello stesso posto. |
 | 🎮 **Pronto per giocare** | Steam, Lutris, GameMode, MangoHud e Gamescope sono già installati, e il driver della scheda video lo sceglie l'installazione. |

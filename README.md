@@ -12,7 +12,7 @@
 
 **English** · [Italiano](README.it.md)
 
-[**Download**](https://github.com/DarkDestraction/darkland-aggiornamenti/releases/latest) · [Features](#features) · [Screenshots](#screenshots) · [Installation](#installation) · [Updates](#updates) · [FAQ](#faq) · [Changelog](CHANGELOG.md)
+[**Download**](https://github.com/DarkDestraction/darkland-aggiornamenti/releases/latest) · [**Themes**](https://darkdestraction.github.io/darkland-temi/) · [Features](#features) · [Screenshots](#screenshots) · [Installation](#installation) · [Updates](#updates) · [FAQ](#faq) · [Changelog](CHANGELOG.md)
 
 <img src="docs/img/desktop.png" alt="The DarkLand desktop: terminal, file manager and app menu" width="100%">
 
@@ -31,7 +31,7 @@ It is based on Arch Linux, with the kernel and optimised packages from [CachyOS]
 
 | | |
 |---|---|
-| 🎨 **One theme everywhere** | Change theme and bars, windows, icons, login screen and system apps follow. Create, import and export your own. |
+| 🎨 **One theme everywhere** | Change theme and bars, windows, icons, login screen and system apps follow. Create your own, or [download and share them in the gallery](https://darkdestraction.github.io/darkland-temi/). |
 | ⚙️ **A real Settings app** | Displays, network, keyboard and mouse, printers, disks, power, default apps, shortcuts and more. |
 | 🛍️ **App store** | Arch packages and Flathub apps in one place. |
 | 🎮 **Ready for games** | Steam, Lutris, GameMode, MangoHud and Gamescope are preinstalled, and the graphics driver is chosen by the installer. |
