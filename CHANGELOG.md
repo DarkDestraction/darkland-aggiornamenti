@@ -1,5 +1,11 @@
 # Changelog · Novità
 
+## 1.9.1 — 2026-12-28
+- **App icons**: icons of newly installed apps now show up within seconds, without restarting the bar.
+- **Every window has an icon**: games and programs without one of their own (Minecraft included) now get the right icon, or a coloured tile with their initial.
+- *Icone delle app: quelle dei programmi appena installati ora compaiono in pochi secondi, senza riavviare la barra.*
+- *Ogni finestra ha la sua icona: giochi e programmi che non ne avevano una (anche Minecraft) ora mostrano quella giusta, oppure un riquadro colorato con l'iniziale.*
+
 ## 1.9 — 2026-12-28
 - **Fullscreen Windows games**: fixed clicks landing away from the pointer after using the taskbar or when another window opened. New windows now open behind the game.
 - **Taskbar**: clicking a hidden game brings it back instead of minimizing it.
