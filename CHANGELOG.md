@@ -1,5 +1,9 @@
 # Changelog · Novità
 
+## 1.9.3 — 2026-12-29
+- **Keys and macros**: when you choose to open an app, the list of apps now shows up right away. It was empty the first time.
+- *Tasti e macro: scegliendo di aprire un'app, l'elenco delle app ora compare subito. La prima volta era vuoto.*
+
 ## 1.9.2 — 2026-12-29
 - **Displays**: extend, duplicate or turn off each screen, in any combination, from Settings > Displays. The map now shows which screens share the same image.
 - **Tablet as a screen**: it can now duplicate any other screen too, and its place is remembered when you turn it back on.
