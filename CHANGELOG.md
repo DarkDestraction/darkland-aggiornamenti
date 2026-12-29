@@ -1,5 +1,11 @@
 # Changelog · Novità
 
+## 1.9.2 — 2026-12-29
+- **Displays**: extend, duplicate or turn off each screen, in any combination, from Settings > Displays. The map now shows which screens share the same image.
+- **Tablet as a screen**: it can now duplicate any other screen too, and its place is remembered when you turn it back on.
+- *Schermi: da Impostazioni > Schermi puoi estendere, duplicare o spegnere ogni schermo, in qualsiasi combinazione. La mappa ora mostra quali schermi hanno la stessa immagine.*
+- *Tablet come schermo: ora può anche duplicare qualsiasi altro schermo, e quando lo riaccendi torna al suo posto.*
+
 ## 1.9.1 — 2026-12-28
 - **App icons**: icons of newly installed apps now show up within seconds, without restarting the bar.
 - **Every window has an icon**: games and programs without one of their own (Minecraft included) now get the right icon, or a coloured tile with their initial.
