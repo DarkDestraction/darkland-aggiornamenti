@@ -1,5 +1,7 @@
 # Installare DarkLand
 
+[English](installation.md) · **Italiano**
+
 > [Scarica l'ultima ISO](https://github.com/DarkDestraction/darkland-aggiornamenti/releases/latest)
 
 ## Cosa serve
@@ -26,7 +28,7 @@ Se usi **Ventoy**, copia il file `.iso` nella chiavetta (non cancella niente). A
 ## Avviare la chiavetta
 8. Entra nel BIOS (di solito Canc o F2 appena accendi) e **spegni Secure Boot**. Non toccare altro, e non cancellare il TPM.
 9. Riavvia, apri il menu di avvio (F8, F11 o F12) e scegli la chiavetta nella voce che inizia con **UEFI**.
-10. Scegli **DarkLand - prova o installa**. Se lo schermo resta nero, riavvia e scegli **grafica compatibile**.
+10. Scegli **DarkLand - prova o installa / try or install**. Se lo schermo resta nero, riavvia e scegli **grafica compatibile**.
 
 ## Provare senza installare
 Premi **Prova senza installare**: funziona quasi tutto, anche il Negozio (aspetta un minuto dopo esserti collegato a internet).
@@ -35,12 +37,12 @@ Premi **Prova senza installare**: funziona quasi tutto, anche il Negozio (aspett
 - Se blocchi lo schermo, si entra premendo Invio.
 
 ## Installare
-11. L'installazione si apre da sola e ti guida. Finché non premi l'ultimo pulsante, il disco non viene toccato.
+11. L'installazione si apre da sola. Per prima cosa propone una **lingua**: confermala o scegline un'altra, e controlla la tastiera. Per indovinare quella giusta guarda il Windows già presente sul PC (senza modificare niente) e il paese della tua connessione a internet. Finché non premi l'ultimo pulsante, il disco non viene toccato.
 12. **Usa lo spazio libero** è già scelto, e lascia Windows com'è. "Cancella tutto il disco" chiede di scrivere CANCELLA.
    Se internet cade, aspetta che torni e continua da solo. Se chiudi la finestra, si riapre: per fermarlo c'è Interrompi.
 13. Alla fine premi Riavvia e togli la chiavetta quando lo schermo diventa nero.
 
 ## Dopo
 - All'accensione hai 5 secondi per scegliere **Windows** nel menu; altrimenti parte DarkLand.
-- Se un aggiornamento crea problemi, scegli **DarkLand - Ripristino** nello stesso menu.
+- Se un aggiornamento crea problemi, scegli **DarkLand - Ripristino** nello stesso menu (**DarkLand - Recovery** se il sistema non è in italiano).
 - Se Windows non parte più dal menu, entra nel BIOS e sceglilo nell'ordine di avvio: non è stato cancellato.

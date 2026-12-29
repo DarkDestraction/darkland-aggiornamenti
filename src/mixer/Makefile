@@ -1,4 +1,4 @@
-# DarkLand Mixer. Serve: gcc, pkgconf, libpipewire
+# DarkLand Mixer. Needs (serve): gcc, pkgconf, libpipewire
 CXX      ?= g++
 CXXFLAGS ?= -O2
 VBAN_IP  ?= 127.100.10.1

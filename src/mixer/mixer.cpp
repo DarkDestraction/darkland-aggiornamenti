@@ -1,14 +1,14 @@
 // SPDX-License-Identifier: GPL-3.0-only
 //
-// DarkLand Mixer - motore audio
+// DarkLand Mixer - audio engine (motore audio)
 //
-// Un solo nodo PipeWire ("darkland.mixer") con 8 ingressi e 8 uscite stereo.
-// Il programma ha due volti:
-//   darkland-mixer --motore      il motore, tenuto acceso da systemd
-//   darkland-mixer <comando>     il client, che parla col motore via socket
+// A single PipeWire node ("darkland.mixer") with 8 stereo inputs and 8 stereo outputs.
+// The program has two faces:
+//   darkland-mixer --motore      the engine, kept running by systemd
+//   darkland-mixer <command>     the client, which talks to the engine over a socket
 //
-// Ingressi (strip): 1..5 dispositivi veri, poi input, aux, vaio3 (cavi virtuali)
-// Uscite   (bus)  : a1..a5 dispositivi veri, b1..b3 microfoni virtuali
+// Inputs  (strips): 1..5 real devices, then input, aux, vaio3 (virtual cables)
+// Outputs (buses) : a1..a5 real devices, b1..b3 virtual microphones
 
 #include <arpa/inet.h>
 #include <errno.h>
@@ -47,15 +47,15 @@
 #include <spa/pod/builder.h>
 #include <spa/pod/iter.h>
 
-// Indirizzo dei flussi VBAN d'esempio nelle impostazioni di fabbrica.
-// Si cambia in compilazione: make VBAN_IP=192.168.1.10
+// Address of the example VBAN streams in the factory settings.
+// Change it when building: make VBAN_IP=192.168.1.10
 #ifndef VBAN_IP
 #define VBAN_IP "127.100.10.1"
 #endif
 
 using std::string;
 
-// ---------------------------------------------------------------- costanti
+// ---------------------------------------------------------------- constants
 
 static constexpr int STRIPS = 8, BUSES = 8;
 static constexpr uint32_t MAX_FRAMES = 8192;
@@ -65,7 +65,7 @@ static const char *const SN[STRIPS] = {"1", "2", "3", "4", "5", "input", "aux", 
 static const char *const BN[BUSES] = {"a1", "a2", "a3", "a4", "a5", "b1", "b2", "b3"};
 static const char *const BP[BUSES] = {"A1", "A2", "A3", "A4", "A5", "B1", "B2", "B3"};
 
-// ---------------------------------------------------------------- canali
+// ---------------------------------------------------------------- channels
 
 struct Port_ { void *l = nullptr, *r = nullptr; };
 
@@ -87,18 +87,18 @@ struct Bus {
 static Strip strips[STRIPS];
 static Bus buses[BUSES];
 
-// Solo del filo audio: guadagni correnti (per le rampe) e somme dei bus.
+// Audio thread only: current gains (for the ramps) and bus sums.
 static float cur[STRIPS][BUSES];
 static float mix_buf[BUSES][2][MAX_FRAMES];
 
-static float hold[STRIPS + BUSES];      // picco massimo dall'ultimo "picchi"
+static float hold[STRIPS + BUSES];      // highest peak since the last "picchi"
 
 // ---------------------------------------------------------------- PipeWire
 
 struct Node { string name, cls, desc, serial; };
 struct Port { uint32_t node = 0; string name; bool out = false; };
 
-// Un programma che sta suonando.
+// A program that is playing.
 struct App {
     pw_proxy *proxy = nullptr;
     spa_hook hook{};
@@ -108,7 +108,7 @@ struct App {
     bool mute = false;
 };
 
-using Pair = std::pair<uint32_t, uint32_t>;     // porta di uscita, porta di ingresso
+using Pair = std::pair<uint32_t, uint32_t>;     // output port, input port
 
 static pw_main_loop *mainloop;
 static pw_loop *loop;
@@ -122,11 +122,11 @@ static int exit_code;
 
 static std::map<uint32_t, Node> nodes;
 static std::map<uint32_t, Port> ports;
-static std::map<uint32_t, Pair> links;          // tutti i collegamenti del sistema
-static std::map<Pair, pw_proxy *> made;         // quelli creati da noi
+static std::map<uint32_t, Pair> links;          // every link in the system
+static std::map<Pair, pw_proxy *> made;         // the ones we created
 static std::map<uint32_t, App *> apps;
 
-// ---------------------------------------------------------------- utilita'
+// ---------------------------------------------------------------- helpers
 
 static bool starts(const string &s, const char *prefix) { return s.rfind(prefix, 0) == 0; }
 
@@ -192,26 +192,26 @@ static void set_timer(spa_source *t, long nsec)
     pw_loop_update_timer(loop, t, &v, nullptr, false);
 }
 
-// I collegamenti si rifanno tutti insieme, poco dopo l'ultima novita'.
+// Links are rebuilt all together, shortly after the last change.
 static void arm_timer() { set_timer(timer, 150000000); }
 
 // ---------------------------------------------------------------- VBAN
 //
-// Audio in rete, compatibile con VoiceMeeter. In invio i pacchetti li fa un
-// filo a parte, che legge da un anello per bus; la ricezione la fa il modulo
-// vban-recv di PipeWire.
+// Network audio, compatible with VoiceMeeter. When sending, packets are built by a
+// separate thread, which reads from one ring per bus; receiving is done by PipeWire's
+// vban-recv module.
 
 namespace vban {
 
-static constexpr uint32_t RING = 16384;         // fotogrammi, potenza di 2
-static constexpr int PACKET = 256;              // fotogrammi per pacchetto
+static constexpr uint32_t RING = 16384;         // frames, power of 2
+static constexpr int PACKET = 256;              // frames per packet
 static constexpr int STREAMS = 8;
 
 struct Ring {
     int16_t data[RING][2];
     std::atomic<uint64_t> write{0};
     uint64_t read = 0;
-    int64_t next = 0;                           // quando puo' partire il prossimo
+    int64_t next = 0;                           // when the next one may leave
     std::atomic<bool> wanted{false};
 };
 
@@ -229,7 +229,7 @@ static In in[STREAMS];
 static Out out[STREAMS];
 static Sent sent[STREAMS];
 
-static std::mutex lock;                         // protegge tutto cio' che segue
+static std::mutex lock;                         // protects everything below
 static bool enabled = true;
 static int port = 6980;
 static int module_error;
@@ -254,7 +254,7 @@ static void schedule_reload()
     if (reload_timer) set_timer(reload_timer, 200000000);
 }
 
-// Dice al filo audio quali bus servono alla rete (con lock preso).
+// Tells the audio thread which buses the network needs (lock held).
 static void update_wanted()
 {
     for (int b = 0; b < BUSES; b++) {
@@ -304,7 +304,7 @@ static string host_addresses()
     return s;
 }
 
-// Righe per il file delle impostazioni.
+// Lines for the settings file.
 static string text()
 {
     std::ostringstream o;
@@ -344,10 +344,10 @@ static void send_loop()
             Ring &r = rings[b];
             uint64_t w = r.write.load();
             if (!r.wanted) { r.read = w; continue; }
-            if (w - r.read > 8192) r.read = w - 1024;       // rimasti indietro
+            if (w - r.read > 8192) r.read = w - 1024;       // fallen behind
             int64_t now = now_ns();
             if (w - r.read < PACKET || r.next > now) continue;
-            // 256 fotogrammi durano 5,33 ms: un filo meno, per non accumulare.
+            // 256 frames last 5.33 ms: slightly less, so they do not pile up.
             r.next = std::max<int64_t>(r.next + 5173333, now - 10666666);
             for (int i = 0; i < PACKET; i++, r.read++)
                 memcpy(p.data[i], r.data[r.read & (RING - 1)], sizeof(p.data[i]));
@@ -362,7 +362,7 @@ static void send_loop()
                 memcpy(p.magic, "VBAN", 4);
                 p.rate = 3;                     // 48000 Hz
                 p.samples = PACKET - 1;
-                p.channels = 1;                 // 2 canali
+                p.channels = 1;                 // 2 channels
                 p.format = 1;                   // 16 bit
                 memset(p.name, 0, sizeof(p.name));
                 memcpy(p.name, o.name.data(), std::min(o.name.size(), sizeof(p.name)));
@@ -371,7 +371,7 @@ static void send_loop()
                 ssize_t n = sendto(sock, &p, sizeof(p), MSG_DONTWAIT | MSG_NOSIGNAL,
                                    (sockaddr *)&to, sizeof(to));
                 s.error = n > 0 ? 0 : errno;
-                if (n > 0) s.last = now;        // l'ultimo invio riuscito
+                if (n > 0) s.last = now;        // the last successful send
             }
         }
     }
@@ -380,7 +380,7 @@ static void send_loop()
 static string module_args()
 {
     std::ostringstream o;
-    std::set<string> names;                     // lo stesso nome vale una volta sola
+    std::set<string> names;                     // the same name counts only once
     for (int i = 0; i < STREAMS; i++) {
         const In &s = in[i];
         if (!s.on || s.name.empty() || !names.insert(s.name).second) continue;
@@ -423,9 +423,9 @@ static void reload(void *, uint64_t)
 
 } // namespace vban
 
-// ---------------------------------------------------------------- filo audio
+// ---------------------------------------------------------------- audio thread
 //
-// Qui niente memoria allocata, niente lock, niente attese.
+// No memory allocation, no locks and no waiting in here.
 
 static void raise(std::atomic<float> &peak, float v)
 {
@@ -461,7 +461,7 @@ static void on_process(void *, spa_io_position *position)
         bool mono = s.mono;
         float gain = db_gain(s.gain);
 
-        float pl = 0, pr = 0;                   // picchi prima del cursore
+        float pl = 0, pr = 0;                   // peaks before the fader
         for (uint32_t k = 0; k < n; k++) {
             if (l) pl = std::max(pl, fabsf(l[k]));
             if (r) pr = std::max(pr, fabsf(r[k]));
@@ -474,7 +474,7 @@ static void on_process(void *, spa_io_position *position)
             float c = cur[i][b];
             cur[i][b] = target;
             if (c == 0.0f && target == 0.0f) continue;
-            float step = (target - c) / (float)n;       // rampa: niente scatti
+            float step = (target - c) / (float)n;       // ramp: no clicks
             float *ml = mix_buf[b][0], *mr = mix_buf[b][1];
             for (uint32_t k = 0; k < n; k++) {
                 c += step;
@@ -518,11 +518,11 @@ static void on_process(void *, spa_io_position *position)
     }
 }
 
-// ---------------------------------------------------------------- dispositivi
+// ---------------------------------------------------------------- devices
 
 struct Device { string name, desc; };
 
-// Trova un nodo per nome; "auto" e' il primo dispositivo vero.
+// Finds a node by name; "auto" is the first real device.
 static uint32_t find_node(const string &name, bool input)
 {
     const char *alsa = input ? "alsa_input." : "alsa_output.";
@@ -535,7 +535,7 @@ static uint32_t find_node(const string &name, bool input)
 
 static uint32_t find_port(uint32_t node, bool out, std::initializer_list<const char *> names)
 {
-    for (const char *name : names)              // l'ordine e' la preferenza
+    for (const char *name : names)              // the order is the preference
         for (auto &[id, p] : ports)
             if (p.node == node && p.out == out && p.name == name) return id;
     return SPA_ID_INVALID;
@@ -554,7 +554,7 @@ static std::vector<Device> devices(bool input)
     return v;
 }
 
-// Il nome da mostrare per il dispositivo scelto.
+// The name to show for the chosen device.
 static string label(const string &dev, bool input)
 {
     if (dev == "nessuno") return "-";
@@ -564,7 +564,7 @@ static string label(const string &dev, bool input)
     return (dev == "auto" ? "auto: " : "") + (n.desc.empty() ? n.name : n.desc);
 }
 
-// ---------------------------------------------------------------- collegamenti
+// ---------------------------------------------------------------- links
 
 static void want_link(std::set<Pair> &want, uint32_t out, uint32_t in)
 {
@@ -577,7 +577,7 @@ static void drop_link(std::map<Pair, pw_proxy *>::iterator &i)
     i = made.erase(i);
 }
 
-// Calcola i collegamenti che servono, toglie i nostri di troppo, crea i mancanti.
+// Works out the links needed, removes our extra ones, creates the missing ones.
 static void relink(void *, uint64_t)
 {
     uint32_t self = find_node("darkland.mixer", false);
@@ -627,9 +627,9 @@ static void relink(void *, uint64_t)
     }
 }
 
-// ---------------------------------------------------------------- programmi
+// ---------------------------------------------------------------- programs
 
-// Su quale ingresso virtuale sta suonando un programma (-1: altrove).
+// Which virtual input a program is playing on (-1: somewhere else).
 static int app_strip(uint32_t id)
 {
     for (auto &[lid, l] : links) {
@@ -644,7 +644,7 @@ static int app_strip(uint32_t id)
     return -1;
 }
 
-// volume < 0: lascialo com'e'; mute -1: lascialo com'e'.
+// volume < 0: leave it as it is; mute -1: leave it as it is.
 static void set_app(App *a, float volume, int mute)
 {
     uint8_t buf[1024];
@@ -712,7 +712,7 @@ static void watch_app(uint32_t id)
     apps[id] = a;
 }
 
-// ---------------------------------------------------------------- registro
+// ---------------------------------------------------------------- registry
 
 static uint32_t number(const string &s) { return (uint32_t)strtol(s.c_str(), nullptr, 10); }
 
@@ -768,7 +768,7 @@ static void on_global_remove(void *, uint32_t id)
     arm_timer();
 }
 
-// ---------------------------------------------------------------- impostazioni
+// ---------------------------------------------------------------- settings
 
 static string run_command(const string &line);
 
@@ -787,7 +787,7 @@ static void defaults()
     }
     enum { A1, A2, B1 = 5, B2, B3 };
     strips[0].to[B1] = true;                            // cable -> b1
-    strips[1].to[B2] = true;                            // microfono -> b2
+    strips[1].to[B2] = true;                            // microphone -> b2
     strips[1].gain = 12;
     for (int i = 2; i < 5; i++) strips[i].to[A1] = strips[i].to[B1] = true;
     strips[5].to[A1] = true;                            // input -> a1
@@ -808,8 +808,8 @@ static void defaults()
     vban::defaults();
 }
 
-// Il file delle impostazioni e' fatto degli stessi comandi del client,
-// piu' le righe "dev <canale> <nome>".
+// The settings file is made of the same commands the client uses,
+// plus the "dev <channel> <name>" lines.
 static string settings_text()
 {
     std::ostringstream o;
@@ -865,7 +865,7 @@ static void autosave()
     if (t != last_saved && write_settings("impostazioni.conf", t)) last_saved = t;
 }
 
-// ---------------------------------------------------------------- stato
+// ---------------------------------------------------------------- status
 
 static string vban_json()
 {
@@ -946,7 +946,7 @@ static string state_json()
     return o.str();
 }
 
-// ---------------------------------------------------------------- comandi
+// ---------------------------------------------------------------- commands
 
 static void meters(void *, uint64_t);
 
@@ -1019,7 +1019,7 @@ static string cmd_devices()
     return o.str();
 }
 
-// Accetta il numero dell'elenco, il nome esatto o un pezzo della descrizione.
+// Accepts the number in the list, the exact name or part of the description.
 static string choose_device(const string &want, bool input, string &chosen)
 {
     auto lower = [](string s) {
@@ -1237,7 +1237,7 @@ static string run_command(const string &line)
         arm_timer();
         return "ok\n";
     }
-    if (cmd == "riavvia") {                     // lo riaccende systemd
+    if (cmd == "riavvia") {                     // systemd starts it again
         pw_main_loop_quit(mainloop);
         return "ok\n";
     }
@@ -1251,8 +1251,8 @@ static string run_command(const string &line)
 
 // ---------------------------------------------------------------- socket
 //
-// Tre tipi di client: un comando e via; "livelli", che riceve solo i livelli;
-// "ui", la finestra, che riceve stato ("S ") e livelli ("L ") e manda comandi.
+// Three kinds of client: one command and done; "livelli", which only receives levels;
+// "ui", the window, which receives status ("S ") and levels ("L ") and sends commands.
 
 struct Ui {
     int fd = -1;
@@ -1263,7 +1263,7 @@ struct Ui {
 static std::vector<int> watchers;
 static std::vector<Ui *> uis;
 
-// Falso se il client va chiuso. Un client lento perde la riga, non si blocca nulla.
+// False if the client must be closed. A slow client loses the line, nothing blocks.
 static bool send_line(int fd, const string &s)
 {
     ssize_t n = send(fd, s.data(), s.size(), MSG_DONTWAIT | MSG_NOSIGNAL);
@@ -1281,7 +1281,7 @@ static bool ui_state(Ui *u, bool force)
 static void ui_close(size_t i)
 {
     Ui *u = uis[i];
-    pw_loop_destroy_source(loop, u->source);    // chiude anche il socket
+    pw_loop_destroy_source(loop, u->source);    // also closes the socket
     delete u;
     uis.erase(uis.begin() + i);
 }
@@ -1346,7 +1346,7 @@ static void on_client(void *, int listener, uint32_t)
     close(fd);
 }
 
-// Ogni 50 ms: livelli a chi li guarda. Ogni secondo: salvataggio automatico.
+// Every 50 ms: levels to whoever is watching. Every second: automatic save.
 static void meters(void *, uint64_t)
 {
     static int tick;
@@ -1397,7 +1397,7 @@ static int show_levels(int fd)
             for (int c = 0; c < 2; c++) {
                 float v = strtof(p, &p);
                 float &s = shown[i][c];
-                s = fmaxf(v > 0 ? 20.0f * log10f(v) : GAIN_MIN, s - 1.5f);      // scende piano
+                s = fmaxf(v > 0 ? 20.0f * log10f(v) : GAIN_MIN, s - 1.5f);      // falls slowly
                 float x = std::min(std::max(s, GAIN_MIN), GAIN_MAX);
                 int n = (int)lroundf((x + 60.0f) / 72.0f * WIDTH);
                 printf(" \033[38;2;168;85;247m");
@@ -1433,7 +1433,7 @@ static int client(int argc, char **argv)
     return 0;
 }
 
-// ---------------------------------------------------------------- avvio
+// ---------------------------------------------------------------- startup
 
 static void on_quit(void *, int) { pw_main_loop_quit(mainloop); }
 
@@ -1441,7 +1441,7 @@ static void on_core_error(void *, uint32_t id, int, int res, const char *message
 {
     if (id != PW_ID_CORE || res != -EPIPE) return;
     fprintf(stderr, "PipeWire chiuso: %s\n", message);
-    exit_code = 1;                              // systemd ci riaccende
+    exit_code = 1;                              // systemd starts us again
     pw_main_loop_quit(mainloop);
 }
 

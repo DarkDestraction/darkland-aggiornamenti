@@ -4,7 +4,7 @@
 
 **Un desktop Linux completo, scuro e pronto per giocare, basato su Arch e Hyprland.<br>Si regola tutto da finestre e pulsanti, non da file di configurazione.**
 
-![Versione](https://img.shields.io/badge/versione-1.9.3-A855F7?style=flat-square)
+![Versione](https://img.shields.io/badge/versione-2.0-A855F7?style=flat-square)
 ![Base](https://img.shields.io/badge/base-Arch%20Linux-7C3AED?style=flat-square&logo=archlinux&logoColor=white)
 ![Desktop](https://img.shields.io/badge/desktop-Hyprland-7C3AED?style=flat-square)
 ![Licenza](https://img.shields.io/badge/licenza-GPL--3.0-7C3AED?style=flat-square)
@@ -12,7 +12,7 @@
 
 [English](README.md) · **Italiano**
 
-[**Scarica**](https://github.com/DarkDestraction/darkland-aggiornamenti/releases/latest) · [**Temi**](https://darkdestraction.github.io/darkland-temi/) · [Funzioni](#funzioni) · [Immagini](#immagini) · [Installazione](#installazione) · [Aggiornamenti](#aggiornamenti) · [Domande](#domande-frequenti) · [Novità](CHANGELOG.md)
+[**Scarica**](https://github.com/DarkDestraction/darkland-aggiornamenti/releases/latest) · [**Temi**](https://darkdestraction.github.io/darkland-temi/) · [Funzioni](#funzioni) · [Immagini](#immagini) · [Installazione](#installazione) · [Aggiornamenti](#aggiornamenti) · [Domande](#domande-frequenti) · [Novità](CHANGELOG.it.md)
 
 <img src="docs/img/desktop.png" alt="Il desktop di DarkLand: terminale, gestore dei file e menu delle app" width="100%">
 
@@ -25,12 +25,13 @@ Hyprland è veloce e bello, ma di solito si parte da uno schermo vuoto e un file
 È basato su Arch Linux, con il kernel e i pacchetti ottimizzati di [CachyOS](https://cachyos.org).
 
 > [!NOTE]
-> DarkLand è un progetto giovane, portato avanti da una sola persona. **L'interfaccia per ora è solo in italiano** e le prove su PC veri sono ancora poche.
+> DarkLand è un progetto giovane, portato avanti da una sola persona. Le prove su PC veri sono ancora poche, e gran parte delle traduzioni non è ancora stata controllata da chi parla quella lingua: le correzioni sono benvenute.
 
 ## Funzioni
 
 | | |
 |---|---|
+| 🌍 **La tua lingua** | 32 lingue. L'installazione capisce quale ti serve e ti chiede conferma; la cambi quando vuoi dalle Impostazioni. |
 | 🎨 **Un tema per tutto** | Cambi tema e cambiano barre, finestre, icone, schermata di accesso e app di sistema. Puoi creare i tuoi, oppure [scaricarli e condividerli nella galleria](https://darkdestraction.github.io/darkland-temi/). |
 | ⚙️ **Impostazioni vere** | Schermi, rete, tastiera e mouse, stampanti, dischi, riposo, app predefinite, scorciatoie e altro. |
 | 🛍️ **Negozio** | Pacchetti di Arch e app di Flathub nello stesso posto. |

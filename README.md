@@ -4,7 +4,7 @@
 
 **A complete, dark, gaming-ready Linux desktop built on Arch and Hyprland.<br>Everything is set from windows and buttons, not from config files.**
 
-![Version](https://img.shields.io/badge/version-1.9.3-A855F7?style=flat-square)
+![Version](https://img.shields.io/badge/version-2.0-A855F7?style=flat-square)
 ![Base](https://img.shields.io/badge/base-Arch%20Linux-7C3AED?style=flat-square&logo=archlinux&logoColor=white)
 ![Desktop](https://img.shields.io/badge/desktop-Hyprland-7C3AED?style=flat-square)
 ![License](https://img.shields.io/badge/license-GPL--3.0-7C3AED?style=flat-square)
@@ -14,7 +14,7 @@
 
 [**Download**](https://github.com/DarkDestraction/darkland-aggiornamenti/releases/latest) · [**Themes**](https://darkdestraction.github.io/darkland-temi/) · [Features](#features) · [Screenshots](#screenshots) · [Installation](#installation) · [Updates](#updates) · [FAQ](#faq) · [Changelog](CHANGELOG.md)
 
-<img src="docs/img/desktop.png" alt="The DarkLand desktop: terminal, file manager and app menu" width="100%">
+<img src="docs/img/en/desktop.png" alt="The DarkLand desktop: terminal, file manager and app menu" width="100%">
 
 </div>
 
@@ -25,12 +25,13 @@ Hyprland is fast and beautiful, but it usually starts as an empty screen and a t
 It is based on Arch Linux, with the kernel and optimised packages from [CachyOS](https://cachyos.org).
 
 > [!NOTE]
-> DarkLand is a young, one-person project. **The interface is currently in Italian only**, and testing on real hardware is still limited.
+> DarkLand is a young, one-person project. Testing on real hardware is still limited, and most translations have not been checked by native speakers yet: corrections are welcome.
 
 ## Features
 
 | | |
 |---|---|
+| 🌍 **Your language** | 32 interface languages. The installer works out which one you need and asks you to confirm; you can change it at any time in Settings. |
 | 🎨 **One theme everywhere** | Change theme and bars, windows, icons, login screen and system apps follow. Create your own, or [download and share them in the gallery](https://darkdestraction.github.io/darkland-temi/). |
 | ⚙️ **A real Settings app** | Displays, network, keyboard and mouse, printers, disks, power, default apps, shortcuts and more. |
 | 🛍️ **App store** | Arch packages and Flathub apps in one place. |
@@ -48,16 +49,16 @@ Optional extras, all off until you enable them: tablet as a second screen, remot
 
 | Store | Lighting |
 |---|---|
-| ![Store](docs/img/negozio.png) | ![Lighting](docs/img/luci.png) |
+| ![Store](docs/img/en/negozio.png) | ![Lighting](docs/img/en/luci.png) |
 | **Themes** | **Updates and task manager** |
-| ![Themes](docs/img/temi.png) | ![Updates and task manager](docs/img/aggiornamenti.png) |
+| ![Themes](docs/img/en/temi.png) | ![Updates and task manager](docs/img/en/aggiornamenti.png) |
 | **Login** | **Installer** |
-| ![Login](docs/img/accesso.png) | ![Installer](docs/img/installazione.png) |
+| ![Login](docs/img/en/accesso.png) | ![Installer](docs/img/en/installazione.png) |
 
 <details>
 <summary><b>Audio mixer</b></summary>
 
-![Mixer](docs/img/mixer.png)
+![Mixer](docs/img/en/mixer.png)
 
 </details>
 
@@ -78,7 +79,7 @@ Optional extras, all off until you enable them: tablet as a second screen, remot
 | **Firmware** | UEFI, with Secure Boot off during installation | |
 | **Internet** | Required: 2–3 GB are downloaded | |
 
-You can try DarkLand from the USB stick without touching the disk, install it next to Windows, or use the whole disk. The full walkthrough is in the [installation guide](docs/installazione.md) (Italian).
+You can try DarkLand from the USB stick without touching the disk, install it next to Windows, or use the whole disk. The full walkthrough is in the [installation guide](docs/installation.md).
 
 <details>
 <summary><b>Checking the download</b></summary>
