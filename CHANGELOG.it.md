@@ -2,6 +2,11 @@
 
 [English](CHANGELOG.md) · **Italiano**
 
+## 2.1 — 2027-01-01
+- **Luci all'accensione**: i colori scelti ora tornano da soli dopo ogni riavvio. Prima mouse e altri dispositivi potevano restare con i colori sbagliati.
+- **Pagina Luci**: aprendola, le luci delle schede madri ASUS non si spengono più.
+- **Logitech G502 HERO**: non dovrebbe più comparire due volte nell'elenco.
+
 ## 2.0 — 2026-12-29
 - **32 lingue**: finestre, menu, notifiche e schermata di accesso ora seguono la tua lingua. Si cambia dalle Impostazioni; quello che non è tradotto compare in inglese.
 - **Installazione**: capisce quale lingua, tastiera e fuso orario ti servono, poi ti chiede conferma.

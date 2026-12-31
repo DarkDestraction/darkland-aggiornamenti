@@ -2,6 +2,11 @@
 
 **English** · [Italiano](CHANGELOG.it.md)
 
+## 2.1 — 2027-01-01
+- **Lights at startup**: the colours you chose now come back on their own after every restart. Before, mice and other devices could keep the wrong colours.
+- **Lights page**: opening it no longer turns off the lights of ASUS motherboards.
+- **Logitech G502 HERO**: it should no longer appear twice in the list.
+
 ## 2.0 — 2026-12-29
 - **32 languages**: windows, menus, notifications and the login screen now follow your language. Change it in Settings; anything not translated appears in English.
 - **Installer**: it works out the language, keyboard and time zone you need, then asks you to confirm.
