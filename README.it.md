@@ -25,7 +25,7 @@ Hyprland è veloce e bello, ma di solito si parte da uno schermo vuoto e un file
 È basato su Arch Linux, con il kernel e i pacchetti ottimizzati di [CachyOS](https://cachyos.org).
 
 > [!NOTE]
-> DarkLand è un progetto giovane, portato avanti da una sola persona. Le prove su PC veri sono ancora poche, e gran parte delle traduzioni non è ancora stata controllata da chi parla quella lingua: le correzioni sono benvenute. [Puoi aiutare provandolo](#cerchiamo-tester).
+> DarkLand è un progetto giovane, portato avanti da una sola persona con l'aiuto dell'IA. Le prove su PC veri sono ancora poche, e gran parte delle traduzioni non è ancora stata controllata da chi parla quella lingua: le correzioni sono benvenute. [Puoi aiutare provandolo](#cerchiamo-tester).
 
 ## Funzioni
 
@@ -170,6 +170,10 @@ DarkLand è stato provato soprattutto in macchine virtuali, quindi una prova sul
 ## Segnalazioni
 
 Hai trovato un problema o hai un'idea? [Apri una segnalazione](https://github.com/DarkDestraction/darkland-aggiornamenti/issues/new/choose), in italiano o in inglese.
+
+## Sostieni il progetto
+
+DarkLand è gratuito e lo resterà. Se ti piace, puoi [sostenere il progetto su Ko-fi](https://ko-fi.com/darkdestraction). Provarlo e segnalare i problemi aiuta altrettanto.
 
 ## Licenza
 
