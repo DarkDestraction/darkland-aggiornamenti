@@ -12,7 +12,7 @@
 
 [English](README.md) · **Italiano**
 
-[**Scarica**](https://github.com/DarkDestraction/darkland-aggiornamenti/releases/latest) · [**Temi**](https://darkdestraction.github.io/darkland-temi/) · [Funzioni](#funzioni) · [Immagini](#immagini) · [Installazione](#installazione) · [Aggiornamenti](#aggiornamenti) · [Domande](#domande-frequenti) · [Novità](CHANGELOG.it.md)
+[**Scarica**](https://github.com/DarkDestraction/darkland-aggiornamenti/releases/latest) · [**Video**](https://darkdestraction.github.io/darkland/it/#video) · [**Temi**](https://darkdestraction.github.io/darkland-temi/) · [Funzioni](#funzioni) · [Immagini](#immagini) · [Installazione](#installazione) · [Aggiornamenti](#aggiornamenti) · [Domande](#domande-frequenti) · [Novità](CHANGELOG.it.md)
 
 <img src="docs/img/desktop.png" alt="Il desktop di DarkLand: terminale, gestore dei file e menu delle app" width="100%">
 
