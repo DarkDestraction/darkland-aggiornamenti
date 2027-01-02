@@ -2,6 +2,9 @@
 
 [English](CHANGELOG.md) · **Italiano**
 
+## 2.1.1 — 2027-01-02
+- **Installazione**: avviandola appena acceso il PC dalla chiavetta, non si ferma più con un errore. Cambia solo la ISO: chi ha già DarkLand non nota differenze.
+
 ## 2.1 — 2027-01-01
 - **Luci all'accensione**: i colori scelti ora tornano da soli dopo ogni riavvio. Prima mouse e altri dispositivi potevano restare con i colori sbagliati.
 - **Pagina Luci**: aprendola, le luci delle schede madri ASUS non si spengono più.

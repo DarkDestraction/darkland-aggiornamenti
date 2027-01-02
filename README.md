@@ -4,7 +4,7 @@
 
 **A complete, dark, gaming-ready Linux desktop built on Arch and Hyprland.<br>Everything is set from windows and buttons, not from config files.**
 
-![Version](https://img.shields.io/badge/version-2.1-A855F7?style=flat-square)
+![Version](https://img.shields.io/badge/version-2.1.1-A855F7?style=flat-square)
 ![Base](https://img.shields.io/badge/base-Arch%20Linux-7C3AED?style=flat-square&logo=archlinux&logoColor=white)
 ![Desktop](https://img.shields.io/badge/desktop-Hyprland-7C3AED?style=flat-square)
 ![License](https://img.shields.io/badge/license-GPL--3.0-7C3AED?style=flat-square)

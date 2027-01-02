@@ -2,6 +2,9 @@
 
 **English** · [Italiano](CHANGELOG.it.md)
 
+## 2.1.1 — 2027-01-02
+- **Installation**: starting it right after booting from the USB stick no longer stops with an error. Only the ISO changes: if you already have DarkLand, nothing looks different.
+
 ## 2.1 — 2027-01-01
 - **Lights at startup**: the colours you chose now come back on their own after every restart. Before, mice and other devices could keep the wrong colours.
 - **Lights page**: opening it no longer turns off the lights of ASUS motherboards.
