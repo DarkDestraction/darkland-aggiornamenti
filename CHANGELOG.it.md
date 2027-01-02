@@ -2,6 +2,10 @@
 
 [English](CHANGELOG.md) · **Italiano**
 
+## 2.2 — 2027-01-02
+- **19 temi nuovi**, tutti già nel sistema: Orchid, Rose, Ruby, Coral, Ember, Amber, Lemon, Lime, Forest, Mint, Teal, Ice, Ocean, Sapphire, Indigo, Bronze, Silver, Graphite e Midnight, con il nero pieno per gli schermi OLED. Il tuo tema resta quello che hai scelto.
+- **Pagina Temi**: i temi sono ordinati per colore, i tuoi in fondo, e l'elenco si apre su quello in uso.
+
 ## 2.1.1 — 2027-01-02
 - **Installazione**: avviandola appena acceso il PC dalla chiavetta, non si ferma più con un errore. Cambia solo la ISO: chi ha già DarkLand non nota differenze.
 

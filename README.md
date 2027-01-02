@@ -4,7 +4,7 @@
 
 **A complete, dark, gaming-ready Linux desktop built on Arch and Hyprland.<br>Everything is set from windows and buttons, not from config files.**
 
-![Version](https://img.shields.io/badge/version-2.1.1-A855F7?style=flat-square)
+![Version](https://img.shields.io/badge/version-2.2-A855F7?style=flat-square)
 ![Base](https://img.shields.io/badge/base-Arch%20Linux-7C3AED?style=flat-square&logo=archlinux&logoColor=white)
 ![Desktop](https://img.shields.io/badge/desktop-Hyprland-7C3AED?style=flat-square)
 ![License](https://img.shields.io/badge/license-GPL--3.0-7C3AED?style=flat-square)
@@ -32,7 +32,7 @@ It is based on Arch Linux, with the kernel and optimised packages from [CachyOS]
 | | |
 |---|---|
 | 🌍 **Your language** | 32 interface languages. The installer works out which one you need and asks you to confirm; you can change it at any time in Settings. |
-| 🎨 **One theme everywhere** | Change theme and bars, windows, icons, login screen and system apps follow. Create your own, or [download and share them in the gallery](https://darkdestraction.github.io/darkland-temi/). |
+| 🎨 **One theme everywhere** | 20 built-in themes. Change theme and bars, windows, icons, login screen and system apps follow. Create your own, or [download and share them in the gallery](https://darkdestraction.github.io/darkland-temi/). |
 | ⚙️ **A real Settings app** | Displays, network, keyboard and mouse, printers, disks, power, default apps, shortcuts and more. |
 | 🛍️ **App store** | Arch packages and Flathub apps in one place. |
 | 🎮 **Ready for games** | Steam, Lutris, GameMode, MangoHud and Gamescope are preinstalled, and the graphics driver is chosen by the installer. |

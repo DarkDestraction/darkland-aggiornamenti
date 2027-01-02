@@ -2,6 +2,10 @@
 
 **English** · [Italiano](CHANGELOG.it.md)
 
+## 2.2 — 2027-01-02
+- **19 new themes**, all built in: Orchid, Rose, Ruby, Coral, Ember, Amber, Lemon, Lime, Forest, Mint, Teal, Ice, Ocean, Sapphire, Indigo, Bronze, Silver, Graphite and Midnight, which is true black for OLED screens. Your current theme stays as it is.
+- **Themes page**: themes are sorted by colour, with yours at the end, and the list opens on the one in use.
+
 ## 2.1.1 — 2027-01-02
 - **Installation**: starting it right after booting from the USB stick no longer stops with an error. Only the ISO changes: if you already have DarkLand, nothing looks different.
 

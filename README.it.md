@@ -4,7 +4,7 @@
 
 **Un desktop Linux completo, scuro e pronto per giocare, basato su Arch e Hyprland.<br>Si regola tutto da finestre e pulsanti, non da file di configurazione.**
 
-![Versione](https://img.shields.io/badge/versione-2.1.1-A855F7?style=flat-square)
+![Versione](https://img.shields.io/badge/versione-2.2-A855F7?style=flat-square)
 ![Base](https://img.shields.io/badge/base-Arch%20Linux-7C3AED?style=flat-square&logo=archlinux&logoColor=white)
 ![Desktop](https://img.shields.io/badge/desktop-Hyprland-7C3AED?style=flat-square)
 ![Licenza](https://img.shields.io/badge/licenza-GPL--3.0-7C3AED?style=flat-square)
@@ -32,7 +32,7 @@ Hyprland è veloce e bello, ma di solito si parte da uno schermo vuoto e un file
 | | |
 |---|---|
 | 🌍 **La tua lingua** | 32 lingue. L'installazione capisce quale ti serve e ti chiede conferma; la cambi quando vuoi dalle Impostazioni. |
-| 🎨 **Un tema per tutto** | Cambi tema e cambiano barre, finestre, icone, schermata di accesso e app di sistema. Puoi creare i tuoi, oppure [scaricarli e condividerli nella galleria](https://darkdestraction.github.io/darkland-temi/). |
+| 🎨 **Un tema per tutto** | 20 temi già pronti. Cambi tema e cambiano barre, finestre, icone, schermata di accesso e app di sistema. Puoi creare i tuoi, oppure [scaricarli e condividerli nella galleria](https://darkdestraction.github.io/darkland-temi/). |
 | ⚙️ **Impostazioni vere** | Schermi, rete, tastiera e mouse, stampanti, dischi, riposo, app predefinite, scorciatoie e altro. |
 | 🛍️ **Negozio** | Pacchetti di Arch e app di Flathub nello stesso posto. |
 | 🎮 **Pronto per giocare** | Steam, Lutris, GameMode, MangoHud e Gamescope sono già installati, e il driver della scheda video lo sceglie l'installazione. |
