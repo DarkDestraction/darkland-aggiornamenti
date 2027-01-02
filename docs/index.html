@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; media-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; media-src 'self' https://github.com https://release-assets.githubusercontent.com https://objects.githubusercontent.com; base-uri 'none'; form-action 'none'">
 <title>DarkLand: Hyprland, ready to play</title>
 <meta name="description" content="A complete, dark Linux desktop built on Arch and Hyprland. Ready for gaming, set up from windows and buttons instead of config files.">
 <link rel="canonical" href="https://darkdestraction.github.io/darkland/">
@@ -29,6 +29,11 @@
   <section class="blocco"><div><h2>One theme, everywhere</h2><p>Pick one of the 20 built-in themes and the bars, windows, icons, login screen and system apps all follow. Make your own, or get one from the community gallery.</p></div><img src="img/temi.png" width="1920" height="1080" alt="The themes page"></section>
   <section class="blocco"><div><h2>One store for everything</h2><p>Arch packages and Flathub apps are in the same place, with search and updates.</p></div><img src="img/negozio.png" width="1920" height="1080" alt="The DarkLand store"></section>
   <section class="blocco"><div><h2>RGB lights without extra programs</h2><p>Set each device on its own, give them all one colour, or have them follow the theme. Nothing stays running in the background.</p></div><img src="img/luci.png" width="1920" height="1080" alt="The lights page, with example devices"></section>
+  <section id="windows">
+    <h2>DarkLand vs Windows, same PC</h2><p>Average FPS on the developer's PC (i7-13700KF, RX 6600, 1080p), uncapped. Fortnite: 310-346 on Windows over two matches, 390 on DarkLand. Rocket League: 418 on Windows, 520 on DarkLand. These are a few online matches, in different arenas for Rocket League, not a lab benchmark.</p>
+    <video class="confronto" controls playsinline preload="none" width="1920" height="1080" poster="img/confronto.jpg" aria-label="Side-by-side video of Fortnite and Rocket League on Windows and DarkLand, no sound"><source src="https://github.com/DarkDestraction/darkland/releases/download/video-fps-2027.01.02/darkland-vs-windows.mp4" type="video/mp4"></video>
+    <small><a href="https://github.com/DarkDestraction/darkland/releases/download/video-fps-2027.01.02/darkland-vs-windows.mp4">Download the video (192 MB)</a></small>
+  </section>
   <section>
     <h2>Made for gaming, comfortable for the rest</h2>
     <dl class="punti"><div><dt>Ready to play</dt><dd>Steam, Lutris, GameMode, MangoHud and Gamescope are already installed. The installer picks the graphics driver.</dd></div><div><dt>Keys, macros and DPI</dt><dd>Remap mouse and keyboard, also for a single app or game.</dd></div><div><dt>Your phone on the PC</dt><dd>See and control the screen of Android phones and iPhones.</dd></div><div><dt>Audio mixer</dt><dd>Virtual inputs and outputs, to send each sound where you want.</dd></div><div><dt>Snapshots</dt><dd>One before every system update. You can go back from the boot menu too.</dd></div><div><dt>32 languages</dt><dd>The installer suggests yours and asks you to confirm.</dd></div></dl>

@@ -45,6 +45,19 @@ It is based on Arch Linux, with the kernel and optimised packages from [CachyOS]
 
 Optional extras, all off until you enable them: tablet as a second screen, remote desktop through Tailscale, fan control.
 
+## DarkLand vs Windows
+
+[![Fortnite side by side on Windows and DarkLand: watch the video](images/confronto.jpg)](https://darkdestraction.github.io/darkland/#windows)
+
+[**Watch the side-by-side video**](https://darkdestraction.github.io/darkland/#windows) (2 minutes, no sound). Same PC (i7-13700KF, RX 6600, 1080p), uncapped, recorded with a capture card on a second PC.
+
+| Average FPS | Windows | DarkLand |
+|---|---|---|
+| Fortnite | 310-346 (two matches) | 390 (one match) |
+| Rocket League | 418 | 520 |
+
+A few online matches on one PC, not a lab benchmark: Rocket League was played in different arenas. Your results may differ. Fortnite needs [a few extra steps](guides/fortnite.md).
+
 ## Screenshots
 
 | Store | Lighting |

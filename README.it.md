@@ -45,6 +45,19 @@ Hyprland è veloce e bello, ma di solito si parte da uno schermo vuoto e un file
 
 Funzioni facoltative, spente finché non le accendi: tablet come secondo schermo, desktop remoto con Tailscale, controllo delle ventole.
 
+## DarkLand e Windows a confronto
+
+[![Fortnite affiancato su Windows e DarkLand: guarda il video](images/confronto.jpg)](https://darkdestraction.github.io/darkland/it/#windows)
+
+[**Guarda il video affiancato**](https://darkdestraction.github.io/darkland/it/#windows) (2 minuti, senza audio). Stesso PC (i7-13700KF, RX 6600, 1080p), FPS senza limite, registrato con una scheda d'acquisizione su un secondo PC.
+
+| FPS medi | Windows | DarkLand |
+|---|---|---|
+| Fortnite | 310-346 (due partite) | 390 (una partita) |
+| Rocket League | 418 | 520 |
+
+Sono poche partite online su un solo PC, non un test di laboratorio: le arene di Rocket League erano diverse. Da te i risultati possono cambiare. Per Fortnite servono [alcuni passaggi in più](guides/fortnite.it.md).
+
 ## Immagini
 
 | Negozio | Luci |

@@ -15,7 +15,7 @@ p{margin:0;color:var(--muto);max-width:62ch}
 .testa{padding:clamp(40px,8vw,88px) 0 48px}.testa p{font-size:20px}
 .azioni{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0 14px}small{color:var(--muto);font-size:15px}
 img,video{display:block;width:100%;height:auto;border:1px solid var(--linea);border-radius:12px}
-.grande{border-color:var(--acc)}
+.grande{border-color:var(--acc)}.confronto{margin:28px 0 12px}small a{color:var(--muto)}small a:hover{color:var(--testo)}
 section:not(.testa){margin-top:clamp(64px,10vw,112px)}
 .blocco{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:28px 56px;align-items:center}
 dl,dd{margin:0}dt{font-weight:650}dd{color:var(--muto)}
