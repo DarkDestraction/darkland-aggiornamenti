@@ -2,6 +2,9 @@
 
 [English](CHANGELOG.md) · **Italiano**
 
+## 2.4 — 2027-01-02
+- **Nuovo indirizzo**: DarkLand ora sta tutto in [github.com/DarkDestraction/darkland](https://github.com/DarkDestraction/darkland). Gli aggiornamenti passano da soli al nuovo indirizzo, non devi fare niente.
+
 ## 2.3 — 2027-01-02
 - **Segnala un problema**, in Impostazioni > Extra: prepara un file con hardware, versione ed errori da allegare alla segnalazione. Toglie i dati personali e non invia niente. Se il desktop non parte, da una console c'è il comando `darkland-segnala`.
 - **Secure Boot**: `darkland-sicurezza` non si ferma più sulle schede madri che non mostrano le chiavi di fabbrica, e su ASUS e Gigabyte non le copia più.

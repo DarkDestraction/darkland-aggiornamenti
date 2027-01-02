@@ -2,7 +2,7 @@
 # DarkLand: connects this PC to the DarkLand updates. Run it once, with sudo.  --togli: disconnects the PC and leaves everything as it is
 # DarkLand: collega questo PC agli aggiornamenti di DarkLand. Si lancia una volta sola, con sudo.  --togli: scollega il PC e lascia tutto com'e'
 set -Eeuo pipefail
-URL='https://raw.githubusercontent.com/DarkDestraction/darkland-aggiornamenti/main'; IMPRONTA='91519584A6BA5E509F84559B7F02ED580A648464'; CONF=/etc/pacman.conf
+URL='https://raw.githubusercontent.com/DarkDestraction/darkland/main'; IMPRONTA='91519584A6BA5E509F84559B7F02ED580A648464'; CONF=/etc/pacman.conf
 case $(sed -n 's/^LANG=//p' /etc/locale.conf 2>/dev/null) in it*|\"it*) IT=1;; *) IT=;; esac
 d() { if [[ -n $IT ]]; then echo "$1"; else echo "$2"; fi; }          # italiano, altrimenti inglese / Italian, otherwise English
 [[ $EUID -eq 0 ]] || { d "Lancialo con sudo." "Run it with sudo."; exit 1; }

@@ -4,7 +4,7 @@
 
 **A complete, dark, gaming-ready Linux desktop built on Arch and Hyprland.<br>Everything is set from windows and buttons, not from config files.**
 
-![Version](https://img.shields.io/badge/version-2.3-A855F7?style=flat-square)
+![Version](https://img.shields.io/badge/version-2.4-A855F7?style=flat-square)
 ![Base](https://img.shields.io/badge/base-Arch%20Linux-7C3AED?style=flat-square&logo=archlinux&logoColor=white)
 ![Desktop](https://img.shields.io/badge/desktop-Hyprland-7C3AED?style=flat-square)
 ![License](https://img.shields.io/badge/license-GPL--3.0-7C3AED?style=flat-square)
@@ -106,7 +106,7 @@ Systems installed from the current ISO are already connected to this repository.
 Run this once. It only works on DarkLand systems:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/DarkDestraction/darkland-aggiornamenti/main/collega.sh -o /tmp/collega.sh
+curl -fsSL https://raw.githubusercontent.com/DarkDestraction/darkland/main/collega.sh -o /tmp/collega.sh
 sudo bash /tmp/collega.sh
 ```
 
