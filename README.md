@@ -25,7 +25,7 @@ Hyprland is fast and beautiful, but it usually starts as an empty screen and a t
 It is based on Arch Linux, with the kernel and optimised packages from [CachyOS](https://cachyos.org).
 
 > [!NOTE]
-> DarkLand is a young, one-person project. Testing on real hardware is still limited, and most translations have not been checked by native speakers yet: corrections are welcome.
+> DarkLand is a young, one-person project. Testing on real hardware is still limited, and most translations have not been checked by native speakers yet: corrections are welcome. [You can help by testing it](#testers-wanted).
 
 ## Features
 
@@ -156,6 +156,16 @@ Configuration files you have changed are left alone, and the new version is stor
 
 Most of those supported by OpenRGB. Network lamps such as Philips Hue and Nanoleaf are not included.
 </details>
+
+## Testers wanted
+
+DarkLand has mostly been tested in virtual machines, so a try on your PC really helps. Booting from the USB stick is enough: nothing is written to the disk. The most useful tests right now:
+
+- **NVIDIA cards**: not tested on real hardware yet.
+- **Installing next to Windows**: not tested with a real Windows yet. Only try it on a PC you can afford to reinstall, and back up your files first.
+- **Laptops**: Wi-Fi, audio, Bluetooth, sleep and wake-up.
+
+[**Tell us how it went**](https://github.com/DarkDestraction/darkland-aggiornamenti/issues/new?template=prova.yml), even if everything works. It takes a couple of minutes.
 
 ## Feedback
 

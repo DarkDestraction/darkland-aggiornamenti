@@ -1,0 +1,58 @@
+name: "🧪 Hardware test / Prova su PC"
+description: "Tell us how DarkLand runs on your PC, even if everything works · Racconta come va DarkLand sul tuo PC, anche se funziona tutto"
+title: "[Test] "
+body:
+  - type: input
+    id: pc
+    attributes:
+      label: "PC"
+      description: "Laptop model, or processor and motherboard · Modello del portatile, oppure processore e scheda madre"
+    validations:
+      required: true
+  - type: input
+    id: video
+    attributes:
+      label: "Graphics card · Scheda video"
+      placeholder: "NVIDIA RTX 3060"
+    validations:
+      required: true
+  - type: dropdown
+    id: modo
+    attributes:
+      label: "How did you try it? · Come l'hai provato?"
+      options:
+        - "From the USB stick only · Solo dalla chiavetta"
+        - "Installed on the whole disk · Installato su tutto il disco"
+        - "Installed next to Windows · Installato accanto a Windows"
+    validations:
+      required: true
+  - type: input
+    id: versione
+    attributes:
+      label: "ISO version · Versione della ISO"
+      description: "It is in the file name · È nel nome del file"
+      placeholder: "2.1.1"
+    validations:
+      required: true
+  - type: checkboxes
+    id: funziona
+    attributes:
+      label: "What works? · Cosa funziona?"
+      description: "Tick only what you tried and works · Spunta solo quello che hai provato e che funziona"
+      options:
+        - label: "Desktop starts · Il desktop parte"
+        - label: "Wi-Fi"
+        - label: "Audio"
+        - label: "Bluetooth"
+        - label: "Installation · Installazione"
+        - label: "Windows still starts · Windows si avvia ancora"
+        - label: "Sleep and wake up (installed system) · Sospensione e risveglio (sistema installato)"
+        - label: "Games · Giochi"
+  - type: textarea
+    id: note
+    attributes:
+      label: "What does not work? · Cosa non funziona?"
+      description: "A photo of the screen is fine too · Va bene anche una foto dello schermo"
+  - type: markdown
+    attributes:
+      value: "Issues are public: remove personal data from text and images. · Le segnalazioni sono pubbliche: togli i dati personali da testi e immagini."
