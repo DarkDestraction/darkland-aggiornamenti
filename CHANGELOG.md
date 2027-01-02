@@ -2,6 +2,11 @@
 
 **English** · [Italiano](CHANGELOG.it.md)
 
+## 2.3 — 2027-01-02
+- **Report a problem**, in Settings > Extra: prepares a file with your hardware, version and errors to attach to a report. It removes personal data and sends nothing. If the desktop doesn't start, run `darkland-segnala` from a console.
+- **Secure Boot**: `darkland-sicurezza` no longer stops on motherboards that don't expose their factory keys, and no longer copies them on ASUS and Gigabyte.
+- **Fortnite guide**: [how to play it on DarkLand](docs/fortnite.md).
+
 ## 2.2.1 — 2027-01-02
 - **The Themes page now has two tabs**: "Built-in" with DarkLand's 20 colours, and "Yours" with the themes you create or import. It opens on the tab of the theme in use.
 

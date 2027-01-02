@@ -4,7 +4,7 @@
 
 **A complete, dark, gaming-ready Linux desktop built on Arch and Hyprland.<br>Everything is set from windows and buttons, not from config files.**
 
-![Version](https://img.shields.io/badge/version-2.2.1-A855F7?style=flat-square)
+![Version](https://img.shields.io/badge/version-2.3-A855F7?style=flat-square)
 ![Base](https://img.shields.io/badge/base-Arch%20Linux-7C3AED?style=flat-square&logo=archlinux&logoColor=white)
 ![Desktop](https://img.shields.io/badge/desktop-Hyprland-7C3AED?style=flat-square)
 ![License](https://img.shields.io/badge/license-GPL--3.0-7C3AED?style=flat-square)
@@ -80,6 +80,8 @@ Optional extras, all off until you enable them: tablet as a second screen, remot
 | **Internet** | Required: 2–3 GB are downloaded | |
 
 You can try DarkLand from the USB stick without touching the disk, install it next to Windows, or use the whole disk. The full walkthrough is in the [installation guide](docs/installation.md).
+
+Want to play Fortnite? It needs a few extra steps: [Fortnite guide](docs/fortnite.md).
 
 <details>
 <summary><b>Checking the download</b></summary>

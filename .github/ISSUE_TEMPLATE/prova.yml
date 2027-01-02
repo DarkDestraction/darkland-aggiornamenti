@@ -31,7 +31,7 @@ body:
     attributes:
       label: "ISO version · Versione della ISO"
       description: "It is in the file name · È nel nome del file"
-      placeholder: "2.1.1"
+      placeholder: "2.2"
     validations:
       required: true
   - type: checkboxes
@@ -52,7 +52,7 @@ body:
     id: note
     attributes:
       label: "What does not work? · Cosa non funziona?"
-      description: "A photo of the screen is fine too · Va bene anche una foto dello schermo"
+      description: "You can attach the file from Settings > Extra > Report a problem, or from the darkland-segnala command. A photo of the screen is fine too · Puoi allegare il file di Impostazioni > Extra > Segnala un problema, o del comando darkland-segnala. Va bene anche una foto dello schermo"
   - type: markdown
     attributes:
       value: "Issues are public: remove personal data from text and images. · Le segnalazioni sono pubbliche: togli i dati personali da testi e immagini."

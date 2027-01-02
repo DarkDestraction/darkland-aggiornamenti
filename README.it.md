@@ -4,7 +4,7 @@
 
 **Un desktop Linux completo, scuro e pronto per giocare, basato su Arch e Hyprland.<br>Si regola tutto da finestre e pulsanti, non da file di configurazione.**
 
-![Versione](https://img.shields.io/badge/versione-2.2.1-A855F7?style=flat-square)
+![Versione](https://img.shields.io/badge/versione-2.3-A855F7?style=flat-square)
 ![Base](https://img.shields.io/badge/base-Arch%20Linux-7C3AED?style=flat-square&logo=archlinux&logoColor=white)
 ![Desktop](https://img.shields.io/badge/desktop-Hyprland-7C3AED?style=flat-square)
 ![Licenza](https://img.shields.io/badge/licenza-GPL--3.0-7C3AED?style=flat-square)
@@ -80,6 +80,8 @@ Funzioni facoltative, spente finché non le accendi: tablet come secondo schermo
 | **Internet** | Necessario: si scaricano 2-3 GB | |
 
 Puoi provare DarkLand dalla chiavetta senza toccare il disco, installarlo accanto a Windows o usare il disco intero. Tutti i passaggi sono nella [guida all'installazione](docs/installazione.md).
+
+Vuoi giocare a Fortnite? Serve qualche passaggio in più: [guida per Fortnite](docs/fortnite.it.md).
 
 <details>
 <summary><b>Controllare il file scaricato</b></summary>
