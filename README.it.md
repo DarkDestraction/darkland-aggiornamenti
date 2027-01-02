@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/img/banner.png" alt="DarkLand" width="100%">
+<img src="images/banner.png" alt="DarkLand" width="100%">
 
 **Un desktop Linux completo, scuro e pronto per giocare, basato su Arch e Hyprland.<br>Si regola tutto da finestre e pulsanti, non da file di configurazione.**
 
@@ -12,9 +12,9 @@
 
 [English](README.md) · **Italiano**
 
-[**Scarica**](https://github.com/DarkDestraction/darkland-aggiornamenti/releases/latest) · [**Video**](https://darkdestraction.github.io/darkland/it/#video) · [**Temi**](https://darkdestraction.github.io/darkland-temi/) · [Funzioni](#funzioni) · [Immagini](#immagini) · [Installazione](#installazione) · [Aggiornamenti](#aggiornamenti) · [Domande](#domande-frequenti) · [Novità](CHANGELOG.it.md)
+[**Scarica**](https://github.com/DarkDestraction/darkland/releases/latest) · [**Video**](https://darkdestraction.github.io/darkland/it/#video) · [**Temi**](https://darkdestraction.github.io/darkland-temi/) · [Funzioni](#funzioni) · [Immagini](#immagini) · [Installazione](#installazione) · [Aggiornamenti](#aggiornamenti) · [Domande](#domande-frequenti) · [Novità](CHANGELOG.it.md)
 
-<img src="docs/img/desktop.png" alt="Il desktop di DarkLand: terminale, gestore dei file e menu delle app" width="100%">
+<img src="images/desktop.png" alt="Il desktop di DarkLand: terminale, gestore dei file e menu delle app" width="100%">
 
 </div>
 
@@ -49,16 +49,16 @@ Funzioni facoltative, spente finché non le accendi: tablet come secondo schermo
 
 | Negozio | Luci |
 |---|---|
-| ![Negozio](docs/img/negozio.png) | ![Luci](docs/img/luci.png) |
+| ![Negozio](images/negozio.png) | ![Luci](images/luci.png) |
 | **Temi** | **Aggiornamenti e Gestione attività** |
-| ![Temi](docs/img/temi.png) | ![Aggiornamenti e Gestione attività](docs/img/aggiornamenti.png) |
+| ![Temi](images/temi.png) | ![Aggiornamenti e Gestione attività](images/aggiornamenti.png) |
 | **Accesso** | **Installazione** |
-| ![Accesso](docs/img/accesso.png) | ![Installazione](docs/img/installazione.png) |
+| ![Accesso](images/accesso.png) | ![Installazione](images/installazione.png) |
 
 <details>
 <summary><b>Mixer audio</b></summary>
 
-![Mixer](docs/img/mixer.png)
+![Mixer](images/mixer.png)
 
 </details>
 
@@ -66,7 +66,7 @@ Funzioni facoltative, spente finché non le accendi: tablet come secondo schermo
 
 ## Installazione
 
-### [⬇ Scarica l'ultima ISO](https://github.com/DarkDestraction/darkland-aggiornamenti/releases/latest)
+### [⬇ Scarica l'ultima ISO](https://github.com/DarkDestraction/darkland/releases/latest)
 
 > [!WARNING]
 > DarkLand è ancora in sviluppo. **Copia i tuoi file prima di installarlo**, oppure provalo prima dalla chiavetta: sul disco non viene scritto niente.
@@ -79,9 +79,9 @@ Funzioni facoltative, spente finché non le accendi: tablet come secondo schermo
 | **Firmware** | UEFI, con Secure Boot spento durante l'installazione | |
 | **Internet** | Necessario: si scaricano 2-3 GB | |
 
-Puoi provare DarkLand dalla chiavetta senza toccare il disco, installarlo accanto a Windows o usare il disco intero. Tutti i passaggi sono nella [guida all'installazione](docs/installazione.md).
+Puoi provare DarkLand dalla chiavetta senza toccare il disco, installarlo accanto a Windows o usare il disco intero. Tutti i passaggi sono nella [guida all'installazione](guides/installazione.md).
 
-Vuoi giocare a Fortnite? Serve qualche passaggio in più: [guida per Fortnite](docs/fortnite.it.md).
+Vuoi giocare a Fortnite? Serve qualche passaggio in più: [guida per Fortnite](guides/fortnite.it.md).
 
 <details>
 <summary><b>Controllare il file scaricato</b></summary>
@@ -131,7 +131,9 @@ I pacchetti sono firmati, e `pacman` rifiuta tutto quello che non corrisponde a 
 | `darkland-*.pkg.tar.zst`, `.sig` | Gli ultimi pacchetti di DarkLand e le loro firme |
 | `darkland.db`, `darkland.files`, `ultima` | L'indice letto da `pacman` e dall'installazione |
 | `collega.sh` | Collega un sistema DarkLand agli aggiornamenti |
-| `docs/` | Guide e immagini |
+| `guides/`, `images/` | Guide e immagini |
+| `src/mixer/` | Il sorgente del motore del mixer audio |
+| `docs/`, `website/` | Il [sito](https://darkdestraction.github.io/darkland/it/) e lo script che lo scrive |
 
 ## Domande frequenti
 
@@ -167,11 +169,11 @@ DarkLand è stato provato soprattutto in macchine virtuali, quindi una prova sul
 - **Installazione accanto a Windows**: mai provata con un Windows vero. Falla solo su un PC che puoi permetterti di reinstallare, e copia prima i tuoi file.
 - **Portatili**: Wi-Fi, audio, Bluetooth, sospensione e risveglio.
 
-[**Raccontaci com'è andata**](https://github.com/DarkDestraction/darkland-aggiornamenti/issues/new?template=prova.yml), anche se funziona tutto. Bastano un paio di minuti.
+[**Raccontaci com'è andata**](https://github.com/DarkDestraction/darkland/issues/new?template=prova.yml), anche se funziona tutto. Bastano un paio di minuti.
 
 ## Segnalazioni
 
-Hai trovato un problema o hai un'idea? [Apri una segnalazione](https://github.com/DarkDestraction/darkland-aggiornamenti/issues/new/choose), in italiano o in inglese.
+Hai trovato un problema o hai un'idea? [Apri una segnalazione](https://github.com/DarkDestraction/darkland/issues/new/choose), in italiano o in inglese.
 
 ## Sostieni il progetto
 

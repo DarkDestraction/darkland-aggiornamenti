@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/img/banner.png" alt="DarkLand" width="100%">
+<img src="images/banner.png" alt="DarkLand" width="100%">
 
 **A complete, dark, gaming-ready Linux desktop built on Arch and Hyprland.<br>Everything is set from windows and buttons, not from config files.**
 
@@ -12,9 +12,9 @@
 
 **English** · [Italiano](README.it.md)
 
-[**Download**](https://github.com/DarkDestraction/darkland-aggiornamenti/releases/latest) · [**Video**](https://darkdestraction.github.io/darkland/#video) · [**Themes**](https://darkdestraction.github.io/darkland-temi/) · [Features](#features) · [Screenshots](#screenshots) · [Installation](#installation) · [Updates](#updates) · [FAQ](#faq) · [Changelog](CHANGELOG.md)
+[**Download**](https://github.com/DarkDestraction/darkland/releases/latest) · [**Video**](https://darkdestraction.github.io/darkland/#video) · [**Themes**](https://darkdestraction.github.io/darkland-temi/) · [Features](#features) · [Screenshots](#screenshots) · [Installation](#installation) · [Updates](#updates) · [FAQ](#faq) · [Changelog](CHANGELOG.md)
 
-<img src="docs/img/en/desktop.png" alt="The DarkLand desktop: terminal, file manager and app menu" width="100%">
+<img src="images/en/desktop.png" alt="The DarkLand desktop: terminal, file manager and app menu" width="100%">
 
 </div>
 
@@ -49,16 +49,16 @@ Optional extras, all off until you enable them: tablet as a second screen, remot
 
 | Store | Lighting |
 |---|---|
-| ![Store](docs/img/en/negozio.png) | ![Lighting](docs/img/en/luci.png) |
+| ![Store](images/en/negozio.png) | ![Lighting](images/en/luci.png) |
 | **Themes** | **Updates and task manager** |
-| ![Themes](docs/img/en/temi.png) | ![Updates and task manager](docs/img/en/aggiornamenti.png) |
+| ![Themes](images/en/temi.png) | ![Updates and task manager](images/en/aggiornamenti.png) |
 | **Login** | **Installer** |
-| ![Login](docs/img/en/accesso.png) | ![Installer](docs/img/en/installazione.png) |
+| ![Login](images/en/accesso.png) | ![Installer](images/en/installazione.png) |
 
 <details>
 <summary><b>Audio mixer</b></summary>
 
-![Mixer](docs/img/en/mixer.png)
+![Mixer](images/en/mixer.png)
 
 </details>
 
@@ -66,7 +66,7 @@ Optional extras, all off until you enable them: tablet as a second screen, remot
 
 ## Installation
 
-### [⬇ Download the latest ISO](https://github.com/DarkDestraction/darkland-aggiornamenti/releases/latest)
+### [⬇ Download the latest ISO](https://github.com/DarkDestraction/darkland/releases/latest)
 
 > [!WARNING]
 > DarkLand is in early development. **Back up your files before installing**, or try it from the USB stick first: nothing is written to the disk.
@@ -79,9 +79,9 @@ Optional extras, all off until you enable them: tablet as a second screen, remot
 | **Firmware** | UEFI, with Secure Boot off during installation | |
 | **Internet** | Required: 2–3 GB are downloaded | |
 
-You can try DarkLand from the USB stick without touching the disk, install it next to Windows, or use the whole disk. The full walkthrough is in the [installation guide](docs/installation.md).
+You can try DarkLand from the USB stick without touching the disk, install it next to Windows, or use the whole disk. The full walkthrough is in the [installation guide](guides/installation.md).
 
-Want to play Fortnite? It needs a few extra steps: [Fortnite guide](docs/fortnite.md).
+Want to play Fortnite? It needs a few extra steps: [Fortnite guide](guides/fortnite.md).
 
 <details>
 <summary><b>Checking the download</b></summary>
@@ -131,7 +131,9 @@ Packages are signed, and `pacman` refuses anything that does not match this key:
 | `darkland-*.pkg.tar.zst`, `.sig` | The latest DarkLand packages and their signatures |
 | `darkland.db`, `darkland.files`, `ultima` | The package index read by `pacman` and the installer |
 | `collega.sh` | Connects a DarkLand system to the updates |
-| `docs/` | Guides and images |
+| `guides/`, `images/` | Guides and screenshots |
+| `src/mixer/` | Source code of the audio mixer engine |
+| `docs/`, `website/` | The [website](https://darkdestraction.github.io/darkland/) and the script that writes it |
 
 ## FAQ
 
@@ -167,11 +169,11 @@ DarkLand has mostly been tested in virtual machines, so a try on your PC really 
 - **Installing next to Windows**: not tested with a real Windows yet. Only try it on a PC you can afford to reinstall, and back up your files first.
 - **Laptops**: Wi-Fi, audio, Bluetooth, sleep and wake-up.
 
-[**Tell us how it went**](https://github.com/DarkDestraction/darkland-aggiornamenti/issues/new?template=prova.yml), even if everything works. It takes a couple of minutes.
+[**Tell us how it went**](https://github.com/DarkDestraction/darkland/issues/new?template=prova.yml), even if everything works. It takes a couple of minutes.
 
 ## Feedback
 
-Found a problem or have an idea? [Open an issue](https://github.com/DarkDestraction/darkland-aggiornamenti/issues/new/choose), in English or Italian.
+Found a problem or have an idea? [Open an issue](https://github.com/DarkDestraction/darkland/issues/new/choose), in English or Italian.
 
 ## Support
 

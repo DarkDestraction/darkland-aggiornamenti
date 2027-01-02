@@ -1,0 +1,26 @@
+:root{--bg:#0B0710;--sup:#151020;--acc:#A855F7;--testo:#E9E3F5;--muto:#A79DC0;--linea:#3A3152;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--testo);font:17px/1.6 system-ui,"Segoe UI",Roboto,sans-serif}
+header,main,footer{max-width:1180px;margin:auto;padding:0 24px}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px 24px;flex-wrap:wrap;padding-block:18px}
+.marchio{font:700 21px ui-monospace,"JetBrains Mono",monospace;color:var(--testo);text-decoration:none}.marchio b{color:var(--acc)}
+nav{display:flex;gap:20px;flex-wrap:wrap}nav a,footer a{color:var(--muto)}nav a:hover,footer a:hover{color:var(--testo)}
+.pulsante{color:inherit;text-decoration:none;text-align:center;border:1px solid var(--linea);background:var(--sup);border-radius:10px;padding:11px 20px}
+.pulsante:hover{border-color:var(--acc)}
+.pieno{background:var(--acc);border-color:var(--acc);color:#13051F;font-weight:650}.pieno:hover{background:#BD7BFA}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+h1{font-size:clamp(36px,7vw,68px);line-height:1.05;letter-spacing:-.03em;margin:0 0 20px;text-wrap:balance}
+h2{font-size:clamp(25px,3.4vw,34px);line-height:1.15;letter-spacing:-.015em;margin:0 0 14px;text-wrap:balance}
+p{margin:0;color:var(--muto);max-width:62ch}
+.testa{padding:clamp(40px,8vw,88px) 0 48px}.testa p{font-size:20px}
+.azioni{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0 14px}small{color:var(--muto);font-size:15px}
+img,video{display:block;width:100%;height:auto;border:1px solid var(--linea);border-radius:12px}
+.grande{border-color:var(--acc)}
+section:not(.testa){margin-top:clamp(64px,10vw,112px)}
+.blocco{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:28px 56px;align-items:center}
+dl,dd{margin:0}dt{font-weight:650}dd{color:var(--muto)}
+.punti{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:28px 40px;margin-top:28px}
+.due{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px}
+.req div{display:grid;grid-template-columns:120px 1fr;gap:16px;padding:10px 0;border-bottom:1px solid var(--linea)}
+footer{margin-top:96px;padding-block:28px 44px;border-top:1px solid var(--linea);font-size:15px}footer p{margin-top:8px}
+@media(max-width:760px){.blocco,.due{grid-template-columns:minmax(0,1fr)}}

@@ -2,7 +2,7 @@
 
 **English** · [Italiano](installazione.md)
 
-> [Download the latest ISO](https://github.com/DarkDestraction/darkland-aggiornamenti/releases/latest)
+> [Download the latest ISO](https://github.com/DarkDestraction/darkland/releases/latest)
 
 ## What you need
 - A PC with a 4th generation (2013) or newer Intel processor, or an AMD Ryzen. If yours is too old, the USB stick itself will tell you.

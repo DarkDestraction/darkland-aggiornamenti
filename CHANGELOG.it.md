@@ -5,7 +5,7 @@
 ## 2.3 — 2027-01-02
 - **Segnala un problema**, in Impostazioni > Extra: prepara un file con hardware, versione ed errori da allegare alla segnalazione. Toglie i dati personali e non invia niente. Se il desktop non parte, da una console c'è il comando `darkland-segnala`.
 - **Secure Boot**: `darkland-sicurezza` non si ferma più sulle schede madri che non mostrano le chiavi di fabbrica, e su ASUS e Gigabyte non le copia più.
-- **Guida per Fortnite**: [come giocarci su DarkLand](docs/fortnite.it.md).
+- **Guida per Fortnite**: [come giocarci su DarkLand](guides/fortnite.it.md).
 
 ## 2.2.1 — 2027-01-02
 - **Pagina Temi divisa in due schede**: "Di sistema" con i 20 colori di DarkLand, "I tuoi" con i temi che crei o importi. Si apre da sola su quella del tema in uso.

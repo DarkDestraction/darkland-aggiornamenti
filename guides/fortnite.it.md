@@ -77,6 +77,6 @@ Ci sono due modi:
 
 - **DarkLand non parte con Secure Boot acceso**: spegnilo nel BIOS, avvia DarkLand e ripeti i passaggi 2 e 3.
 - **`eac-status` segna un errore**: di solito è partita la voce sbagliata. Ripeti `sudo eac-setup boot`. Gli altri casi sono nella [guida di CachyOS](https://wiki.cachyos.org/configuration/easy_anti_cheat/).
-- **Altro**: [scrivici](https://github.com/DarkDestraction/darkland-aggiornamenti/issues/new?template=prova.yml) e allega il file di Impostazioni > Extra > Segnala un problema.
+- **Altro**: [scrivici](https://github.com/DarkDestraction/darkland/issues/new?template=prova.yml) e allega il file di Impostazioni > Extra > Segnala un problema.
 
 È una beta: Epic può cambiare i requisiti in qualsiasi momento.
