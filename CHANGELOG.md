@@ -2,6 +2,9 @@
 
 **English** · [Italiano](CHANGELOG.it.md)
 
+## 2.2.1 — 2027-01-02
+- **The Themes page now has two tabs**: "Built-in" with DarkLand's 20 colours, and "Yours" with the themes you create or import. It opens on the tab of the theme in use.
+
 ## 2.2 — 2027-01-02
 - **19 new themes**, all built in: Orchid, Rose, Ruby, Coral, Ember, Amber, Lemon, Lime, Forest, Mint, Teal, Ice, Ocean, Sapphire, Indigo, Bronze, Silver, Graphite and Midnight, which is true black for OLED screens. Your current theme stays as it is.
 - **Themes page**: themes are sorted by colour, with yours at the end, and the list opens on the one in use.

@@ -2,6 +2,9 @@
 
 [English](CHANGELOG.md) · **Italiano**
 
+## 2.2.1 — 2027-01-02
+- **Pagina Temi divisa in due schede**: "Di sistema" con i 20 colori di DarkLand, "I tuoi" con i temi che crei o importi. Si apre da sola su quella del tema in uso.
+
 ## 2.2 — 2027-01-02
 - **19 temi nuovi**, tutti già nel sistema: Orchid, Rose, Ruby, Coral, Ember, Amber, Lemon, Lime, Forest, Mint, Teal, Ice, Ocean, Sapphire, Indigo, Bronze, Silver, Graphite e Midnight, con il nero pieno per gli schermi OLED. Il tuo tema resta quello che hai scelto.
 - **Pagina Temi**: i temi sono ordinati per colore, i tuoi in fondo, e l'elenco si apre su quello in uso.
